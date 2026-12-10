@@ -13,10 +13,21 @@ const ROOMS = [
     bedType: "Queen Bed",
     sizeSqFt: 220,
     image: "images/ac-room.jpg",
-    photos: ["images/ac-room.jpg", "images/ac-window-corner.jpg", "images/ac-deluxe.jpg"],
+    photos: ["images/ac-room.jpg", "images/ac-deluxe.jpg", "images/ac-window-corner.jpg", "images/ac-bath.jpg"],
+    photoViews: [
+      { src: "images/ac-room.jpg", label: "Front View" },
+      { src: "images/ac-deluxe.jpg", label: "Bed View" },
+      { src: "images/ac-window-corner.jpg", label: "Window View" },
+      { src: "images/ac-bath.jpg", label: "Attached Bath" }
+    ],
     description:
       "Cool, peaceful room with inverter split AC, crisp cotton linens, work desk, and attached hot-water bath.",
-    amenities: ["Split AC", "Free Wi-Fi", "Smart TV", "Hot Water", "Power Backup"]
+    amenities: ["Split AC", "Free Wi-Fi", "Smart TV", "Hot Water", "Power Backup"],
+    specialFeatures: [
+      "Whisper-Quiet Inverter Split AC",
+      "Dedicated Laptop Work Desk",
+      "24-Hr Hot Water Rain Shower"
+    ]
   },
   {
     id: "nonac-budget",
@@ -29,10 +40,21 @@ const ROOMS = [
     bedType: "Single Bed",
     sizeSqFt: 165,
     image: "images/non-ac-single.jpg",
-    photos: ["images/non-ac-single.jpg", "images/non-ac-study.jpg", "images/non-ac-room.jpg"],
+    photos: ["images/non-ac-single.jpg", "images/non-ac-room.jpg", "images/non-ac-study.jpg", "images/ac-bath.jpg"],
+    photoViews: [
+      { src: "images/non-ac-single.jpg", label: "Front View" },
+      { src: "images/non-ac-room.jpg", label: "Bed View" },
+      { src: "images/non-ac-study.jpg", label: "Window & Study" },
+      { src: "images/ac-bath.jpg", label: "Attached Bath" }
+    ],
     description:
       "Clean, economical room with high-speed ceiling fan, cross-ventilation window, study table, and attached bath.",
-    amenities: ["Ceiling Fan", "Free Wi-Fi", "Hot Water", "Study Desk", "Power Backup"]
+    amenities: ["Ceiling Fan", "Free Wi-Fi", "Hot Water", "Study Desk", "Power Backup"],
+    specialFeatures: [
+      "Cross-Ventilation Fresh Breeze",
+      "Solo Study Desk & Reading Lamp",
+      "Express Budget Check-In"
+    ]
   },
   {
     id: "nonac-standard",
@@ -45,10 +67,21 @@ const ROOMS = [
     bedType: "Double Bed",
     sizeSqFt: 210,
     image: "images/non-ac-room.jpg",
-    photos: ["images/non-ac-room.jpg", "images/non-ac-single.jpg", "images/non-ac-colorful.jpg"],
+    photos: ["images/non-ac-room.jpg", "images/non-ac-single.jpg", "images/non-ac-colorful.jpg", "images/ac-bath.jpg"],
+    photoViews: [
+      { src: "images/non-ac-room.jpg", label: "Front View" },
+      { src: "images/non-ac-single.jpg", label: "Bed View" },
+      { src: "images/non-ac-colorful.jpg", label: "Window View" },
+      { src: "images/ac-bath.jpg", label: "Attached Bath" }
+    ],
     description:
       "Bright, airy double room with mosquito-mesh windows, fresh linens, wardrobe, and 24-hour inverter backup.",
-    amenities: ["Ceiling Fan", "Airy Window", "Free Wi-Fi", "LED TV", "Hot Water"]
+    amenities: ["Ceiling Fan", "Airy Window", "Free Wi-Fi", "LED TV", "Hot Water"],
+    specialFeatures: [
+      "Mosquito-Mesh Airy Windows",
+      "24-Hr Inverter Fan Backup",
+      "Full-Length Wardrobe & Mirror"
+    ]
   },
   {
     id: "nonac-comfort",
@@ -60,11 +93,22 @@ const ROOMS = [
     maxGuests: 2,
     bedType: "Double Bed",
     sizeSqFt: 230,
-    image: "images/non-ac-colorful.jpg",
-    photos: ["images/non-ac-colorful.jpg", "images/non-ac-room.jpg", "images/non-ac-single.jpg"],
+    image: "images/non-ac-bright-view.jpg",
+    photos: ["images/non-ac-bright-view.jpg", "images/non-ac-room.jpg", "images/non-ac-study.jpg", "images/ac-bath.jpg"],
+    photoViews: [
+      { src: "images/non-ac-bright-view.jpg", label: "Front View" },
+      { src: "images/non-ac-room.jpg", label: "Bed View" },
+      { src: "images/non-ac-study.jpg", label: "Window & Desk" },
+      { src: "images/ac-bath.jpg", label: "Attached Bath" }
+    ],
     description:
       "Warm, vibrant room with double bed, ceiling fan, wardrobe, dressing mirror, and attached bathroom.",
-    amenities: ["Ceiling Fan", "Wardrobe", "Free Wi-Fi", "Hot Water", "Power Backup"]
+    amenities: ["Ceiling Fan", "Wardrobe", "Free Wi-Fi", "Hot Water", "Power Backup"],
+    specialFeatures: [
+      "Vibrant Cheerful Accent Wall",
+      "Vanity Dressing Mirror Corner",
+      "High-Speed Ceiling Air Flow"
+    ]
   },
   {
     id: "ac-deluxe",
@@ -77,10 +121,21 @@ const ROOMS = [
     bedType: "King Bed + Sofa",
     sizeSqFt: 290,
     image: "images/ac-deluxe.jpg",
-    photos: ["images/ac-deluxe.jpg", "images/ac-window-corner.jpg", "images/ac-superior.jpg"],
+    photos: ["images/ac-deluxe.jpg", "images/ac-room.jpg", "images/ac-window-corner.jpg", "images/ac-bath.jpg"],
+    photoViews: [
+      { src: "images/ac-deluxe.jpg", label: "Front View" },
+      { src: "images/ac-room.jpg", label: "Bed View" },
+      { src: "images/ac-window-corner.jpg", label: "Balcony View" },
+      { src: "images/ac-bath.jpg", label: "Attached Bath" }
+    ],
     description:
       "Spacious air-conditioned stay with balcony glass doors, warm pendant lights, wardrobe, and morning tea service.",
-    amenities: ["Inverter AC", "Free Wi-Fi", "Electric Kettle", "Mini Fridge", "Room Service"]
+    amenities: ["Inverter AC", "Free Wi-Fi", "Electric Kettle", "Mini Fridge", "Room Service"],
+    specialFeatures: [
+      "Private Glass Balcony Door",
+      "Complimentary Morning Tea Kettle",
+      "Mini Fridge & Lounge Sofa"
+    ]
   },
   {
     id: "ac-twin",
@@ -92,11 +147,22 @@ const ROOMS = [
     maxGuests: 3,
     bedType: "King Bed + Lounge Chair",
     sizeSqFt: 320,
-    image: "images/ac-superior.jpg",
-    photos: ["images/ac-superior.jpg", "images/ac-lounge-view.jpg", "images/ac-deluxe.jpg"],
+    image: "images/ac-modern-view.jpg",
+    photos: ["images/ac-modern-view.jpg", "images/ac-superior.jpg", "images/ac-lounge-view.jpg", "images/ac-bath.jpg"],
+    photoViews: [
+      { src: "images/ac-modern-view.jpg", label: "Front View" },
+      { src: "images/ac-superior.jpg", label: "Bed View" },
+      { src: "images/ac-lounge-view.jpg", label: "Lounge & Window" },
+      { src: "images/ac-bath.jpg", label: "Attached Bath" }
+    ],
     description:
       "Bright city-view air-conditioned room with velvet armchair, smart TV, and 24-hour room service.",
-    amenities: ["Inverter AC", "City View", "Free Wi-Fi", "Smart TV", "Mini Fridge"]
+    amenities: ["Inverter AC", "City View", "Free Wi-Fi", "Smart TV", "Mini Fridge"],
+    specialFeatures: [
+      "Panoramic Paderu Hill View",
+      "Velvet Accent Lounge Chair",
+      "OTT Smart TV & Mini Fridge"
+    ]
   },
   {
     id: "nonac-family",
@@ -109,10 +175,21 @@ const ROOMS = [
     bedType: "Two Double Beds",
     sizeSqFt: 310,
     image: "images/non-ac-study.jpg",
-    photos: ["images/non-ac-study.jpg", "images/non-ac-colorful.jpg", "images/non-ac-room.jpg"],
+    photos: ["images/non-ac-study.jpg", "images/non-ac-colorful.jpg", "images/non-ac-room.jpg", "images/ac-bath.jpg"],
+    photoViews: [
+      { src: "images/non-ac-study.jpg", label: "Front View" },
+      { src: "images/non-ac-colorful.jpg", label: "Twin Beds" },
+      { src: "images/non-ac-room.jpg", label: "Window View" },
+      { src: "images/ac-bath.jpg", label: "Attached Bath" }
+    ],
     description:
       "Generous floor space with cozy wooden furniture, ceiling fan, study nook, and cross-ventilation.",
-    amenities: ["Ceiling Fan", "Study Nook", "Free Wi-Fi", "Attached Bath", "Daily Housekeeping"]
+    amenities: ["Ceiling Fan", "Study Nook", "Free Wi-Fi", "Attached Bath", "Daily Housekeeping"],
+    specialFeatures: [
+      "Two Spacious Double Beds (4 Guests)",
+      "Dedicated Family Study & Dining Nook",
+      "Twin Cross-Ventilation Windows"
+    ]
   },
   {
     id: "ac-suite",
@@ -125,12 +202,35 @@ const ROOMS = [
     bedType: "King Bed + Twin Bed",
     sizeSqFt: 380,
     image: "images/ac-suite.jpg",
-    photos: ["images/ac-suite.jpg", "images/ac-lounge-view.jpg", "images/ac-superior.jpg"],
+    photos: ["images/ac-suite.jpg", "images/ac-lounge-view.jpg", "images/ac-superior.jpg", "images/ac-bath.jpg"],
+    photoViews: [
+      { src: "images/ac-suite.jpg", label: "Suite Front" },
+      { src: "images/ac-lounge-view.jpg", label: "Lounge & Sofa" },
+      { src: "images/ac-superior.jpg", label: "City Window" },
+      { src: "images/ac-bath.jpg", label: "Attached Bath" }
+    ],
     description:
       "Premium top-floor suite designed for families or long business trips with lounge seating and quiet comfort.",
-    amenities: ["Dual-Zone AC", "Free Wi-Fi", "Smart TV", "Mini Fridge", "Complimentary Breakfast"]
+    amenities: ["Dual-Zone AC", "Free Wi-Fi", "Smart TV", "Mini Fridge", "Complimentary Breakfast"],
+    specialFeatures: [
+      "Dual-Zone Silent Climate Control",
+      "Complimentary Morning Breakfast",
+      "Top-Floor Soundproof Lounge Suite"
+    ]
   }
 ];
+
+function getRoomViews(room) {
+  if (!room) return [];
+  if (Array.isArray(room.photoViews) && room.photoViews.length > 0) {
+    return room.photoViews;
+  }
+  const fallbackLabels = ["Front View", "Bed View", "Window View", "Attached Bath"];
+  return (room.photos || [room.image]).map((src, idx) => ({
+    src,
+    label: fallbackLabels[idx] || `View ${idx + 1}`
+  }));
+}
 
 const GALLERY_PHOTOS = [
   {
@@ -187,7 +287,15 @@ const GALLERY_PHOTOS = [
     subtitle: "Bright Decor • Double Bed • ₹1,299/night",
     category: "non-ac",
     categoryLabel: "Non-AC Room",
-    image: "images/non-ac-colorful.jpg"
+    image: "images/non-ac-bright-view.jpg"
+  },
+  {
+    roomId: "ac-twin",
+    title: "Modern AC Lounge Suite",
+    subtitle: "Sheer Curtains • Globe Lamp • ₹2,499/night",
+    category: "ac",
+    categoryLabel: "AC Room",
+    image: "images/ac-modern-view.jpg"
   },
   {
     roomId: "nonac-family",
@@ -202,20 +310,185 @@ const GALLERY_PHOTOS = [
 const STORAGE_KEY = "sk_rooms_bookings_v1";
 const USERS_STORAGE_KEY = "sk_rooms_users_v1";
 const CURRENT_USER_KEY = "sk_rooms_current_user_v1";
+const NOTIFICATIONS_STORAGE_KEY = "sk_rooms_notifications_v1";
+const REVIEWS_STORAGE_KEY = "sk_rooms_reviews_v1";
 const GST_RATE = 0.12;
+
+const DEFAULT_REVIEWS = [
+  {
+    id: "REV-101",
+    guestName: "Ramesh K.",
+    roomId: "ac-deluxe",
+    roomName: "Deluxe AC Double Room (Room 202)",
+    category: "ac",
+    rating: 5,
+    comment: "Very clean AC room right near Paderu bus stand. Hot water and Wi-Fi worked smoothly before our early Vanajangi sunrise trip!",
+    createdAt: "2026-11-20T09:15:00.000Z"
+  },
+  {
+    id: "REV-102",
+    guestName: "Priya & Karthik",
+    roomId: "ac-suite",
+    roomName: "Executive AC Family Suite (Room 301)",
+    category: "ac",
+    rating: 5,
+    comment: "Quiet suite with comfortable king bed, instant UPI QR payment & printable receipt. Great hospitality from the owner.",
+    createdAt: "2026-11-22T14:30:00.000Z"
+  },
+  {
+    id: "REV-103",
+    guestName: "Sai Teja",
+    roomId: "nonac-budget",
+    roomName: "Budget Non-AC Single Room (Room 104)",
+    category: "non-ac",
+    rating: 5,
+    comment: "Best budget room in ASR District at ₹799! Fresh ventilation, clean attached bath, and zero noise.",
+    createdAt: "2026-11-24T11:10:00.000Z"
+  },
+  {
+    id: "REV-104",
+    guestName: "Lakshmi Narayana",
+    roomId: "nonac-family",
+    roomName: "Family Non-AC Twin Room (Room 205)",
+    category: "non-ac",
+    rating: 4,
+    comment: "Spacious twin double beds for 4 people. Paid cash at check-in and got SMS confirmation immediately.",
+    createdAt: "2026-11-26T18:45:00.000Z"
+  }
+];
+
+function loadReviews() {
+  try {
+    const raw = localStorage.getItem(REVIEWS_STORAGE_KEY);
+    if (!raw) return DEFAULT_REVIEWS;
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) && parsed.length > 0 ? parsed : DEFAULT_REVIEWS;
+  } catch {
+    return DEFAULT_REVIEWS;
+  }
+}
 const OWNER_WHATSAPP_NUMBER = "916281324877";
 const OWNER_EMAIL = "thangulasiva84@gmail.com";
-const HAS_HTTP_BACKEND = window.location.protocol === "http:" || window.location.protocol === "https:";
+const MERCHANT_UPI_ID = "6281324877@upi";
+const MERCHANT_NAME = "SK Rooms Paderu";
+const API_BASE_STORAGE_KEY = "sk_rooms_api_base_v1";
+const STATIC_DEV_PORTS = new Set(["5500", "5501", "5173", "8080", "4173"]);
+
+const PAYMENT_OPTIONS = [
+  { value: "UPI Payment", icon: "📱", title: "UPI Payment", sub: "GPay / PhonePe / Paytm" },
+  { value: "QR Code Payment", icon: "📷", title: "QR Code Payment", sub: "Scan & Pay Instant" },
+  { value: "Cash Payment", icon: "💵", title: "Cash Payment", sub: "Pay at Hotel Desk" },
+  { value: "Debit / Credit Card", icon: "💳", title: "Card Payment", sub: "Visa / Mastercard / RuPay" }
+];
+
+function buildUpiUri(amount, note = "SK Rooms Booking") {
+  const safeAmount = Math.max(1, Number(amount) || 0).toFixed(2);
+  return `upi://pay?pa=${encodeURIComponent(MERCHANT_UPI_ID)}&pn=${encodeURIComponent(MERCHANT_NAME)}&am=${safeAmount}&cu=INR&tn=${encodeURIComponent(note)}`;
+}
+
+function createQrDataUrl(text) {
+  try {
+    if (typeof window.qrcode !== "function") return null;
+    const qr = window.qrcode(0, "M");
+    qr.addData(text);
+    qr.make();
+    return qr.createDataURL(6, 2);
+  } catch {
+    return null;
+  }
+}
+
+function buildReceiptText(booking) {
+  const receiptNo = booking.receiptNo || `RCPT-${String(booking.bookingId || "").replace(/^SKR-/, "")}`;
+  const status = booking.paymentStatus || "Paid";
+  return [
+    "SK ROOMS — PAYMENT RECEIPT",
+    `Receipt No: ${receiptNo}`,
+    `Booking ID: ${booking.bookingId}`,
+    `Guest: ${booking.guestName} (${booking.guestPhone})`,
+    `Room: ${booking.roomName} (${booking.categoryLabel})`,
+    `Stay: ${booking.checkIn} to ${booking.checkOut} (${booking.nights} ${booking.nights === 1 ? "night" : "nights"})`,
+    `Payment Method: ${booking.paymentMode}`,
+    `Payment Status: ${status}`,
+    booking.paymentRef ? `Reference: ${booking.paymentRef}` : null,
+    `Total Amount (incl. 12% GST): ${formatINR(booking.total)}`,
+    "Location: Main Bazaar Road, Paderu, ASR District"
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
+const NOTIFICATION_LABELS = {
+  booking_confirmation: "Booking Confirmation",
+  booking_cancellation: "Booking Cancellation",
+  checkin_reminder: "Check-in Reminder",
+  payment_confirmation: "Payment Confirmation"
+};
+
+function normalizeApiBase(rawUrl) {
+  const trimmed = String(rawUrl || "").trim().replace(/\/+$/, "");
+  if (!trimmed) return "";
+  if (/^https?:\/\//i.test(trimmed)) return trimmed;
+  return `http://${trimmed}`;
+}
+
+function getDefaultApiBase() {
+  const { protocol, port, hostname } = window.location;
+  const isHttp = protocol === "http:" || protocol === "https:";
+  if (!isHttp) return "http://localhost:3000";
+  if (hostname.endsWith("github.io") || STATIC_DEV_PORTS.has(port)) {
+    return "http://localhost:3000";
+  }
+  return "";
+}
+
+function getApiBase() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const paramApi = params.get("api");
+    if (paramApi) {
+      const normalized = normalizeApiBase(paramApi);
+      if (normalized) {
+        localStorage.setItem(API_BASE_STORAGE_KEY, normalized);
+        return normalized;
+      }
+    }
+    const saved = localStorage.getItem(API_BASE_STORAGE_KEY);
+    if (saved) return normalizeApiBase(saved);
+  } catch {
+    // Ignore storage/URL access errors
+  }
+  if (typeof window.SK_API_BASE === "string" && window.SK_API_BASE.trim()) {
+    return normalizeApiBase(window.SK_API_BASE);
+  }
+  return getDefaultApiBase();
+}
+
+function saveCustomApiBase(rawUrl) {
+  const normalized = normalizeApiBase(rawUrl);
+  try {
+    if (normalized) {
+      localStorage.setItem(API_BASE_STORAGE_KEY, normalized);
+    } else {
+      localStorage.removeItem(API_BASE_STORAGE_KEY);
+    }
+  } catch {
+    // Ignore storage errors
+  }
+  return getApiBase();
+}
 
 async function apiRequest(endpoint, options = {}) {
-  if (!HAS_HTTP_BACKEND) return null;
-  const response = await fetch(endpoint, {
+  const baseUrl = getApiBase();
+  const response = await fetch(`${baseUrl}${endpoint}`, {
     headers: { "Content-Type": "application/json", ...(options.headers || {}) },
     ...options
   });
   const data = await response.json().catch(() => ({}));
   if (!response.ok) {
-    throw new Error(data.error || `Request failed (${response.status})`);
+    const error = new Error(data.error || `Request failed (${response.status})`);
+    error.status = response.status;
+    throw error;
   }
   return data;
 }
@@ -261,8 +534,50 @@ function getWhatsAppUrl(message) {
   return `https://wa.me/${OWNER_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
-function getEmailUrl(subject, body) {
-  return `mailto:${OWNER_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+function getEmailUrl(subject, body, toEmail = OWNER_EMAIL) {
+  const recipient = (toEmail && String(toEmail).trim()) || OWNER_EMAIL;
+  return `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+function getSmsUrl(phone, body) {
+  const digits = String(phone || "").replace(/\D/g, "");
+  const formatted = digits.length === 10 ? `+91${digits}` : digits ? `+${digits}` : `+${OWNER_WHATSAPP_NUMBER}`;
+  return `sms:${formatted}?body=${encodeURIComponent(body)}`;
+}
+
+function loadNotifications() {
+  try {
+    const raw = localStorage.getItem(NOTIFICATIONS_STORAGE_KEY);
+    return raw ? JSON.parse(raw) : [];
+  } catch {
+    return [];
+  }
+}
+
+function buildNotificationContent(type, booking) {
+  const totalText = formatINR(booking.total || 0);
+  if (type === "booking_cancellation") {
+    return {
+      subject: `Booking Cancelled (${booking.bookingId}) - SK Rooms`,
+      message: `Hi ${booking.guestName}, your SK Rooms booking ${booking.bookingId} (${booking.roomName}, ${booking.checkIn} to ${booking.checkOut}) has been cancelled. For support call +91 6281324877.`
+    };
+  }
+  if (type === "checkin_reminder") {
+    return {
+      subject: `Check-in Reminder (${booking.bookingId}) - SK Rooms Paderu`,
+      message: `Reminder: Your check-in at SK Rooms Paderu for ${booking.roomName} (Booking ${booking.bookingId}) is on ${booking.checkIn} (12:00 PM). Need help? Call +91 6281324877.`
+    };
+  }
+  if (type === "payment_confirmation") {
+    return {
+      subject: `Payment Confirmed (${booking.bookingId}) - SK Rooms`,
+      message: `Payment Received! Thank you ${booking.guestName}. We confirmed ${totalText} via ${booking.paymentMode} for Booking ${booking.bookingId} (${booking.roomName}).`
+    };
+  }
+  return {
+    subject: `Booking Confirmed (${booking.bookingId}) - SK Rooms`,
+    message: `Booking Confirmed at SK Rooms! ID: ${booking.bookingId}, Room: ${booking.roomName}, Dates: ${booking.checkIn} to ${booking.checkOut} (${booking.nights} night(s)), Total: ${totalText}. Address: Main Bazaar Road, Paderu.`
+  };
 }
 
 async function sendBackgroundEmail(payload) {
@@ -355,8 +670,10 @@ function calculateNights(checkInStr, checkOutStr) {
 function Header({
   bookingCount,
   currentUser,
+  onSelectRoomPage,
   onOpenBookings,
   onOpenDashboard,
+  onOpenAdmin,
   onOpenAuth,
   onLogout
 }) {
@@ -367,22 +684,60 @@ function Header({
   return html`
     <header className="header">
       <div className="container nav">
-        <a href="#home" className="brand">
-          <img src="images/sk-logo.png" alt="SK Rooms Logo" className="brand-logo" />
+        <a
+          href="#home"
+          className="brand"
+          onClick=${() => {
+            closeMenu();
+            onSelectRoomPage && onSelectRoomPage("all");
+          }}
+        >
           <span>SK Rooms</span>
         </a>
 
         <ul className=${`nav-links ${menuOpen ? "open" : ""}`}>
-          <li><a href="#home" onClick=${closeMenu}>Home</a></li>
-          <li><a href="#rooms" onClick=${closeMenu}>AC & Non-AC Rooms</a></li>
-          <li><a href="#gallery" onClick=${closeMenu}>Room Photos</a></li>
-          <li><a href="#compare" onClick=${closeMenu}>Compare</a></li>
-          <li><a href="#facilities" onClick=${closeMenu}>Facilities</a></li>
-          <li><a href="#location" onClick=${closeMenu}>Location & Map</a></li>
+          <li>
+            <a
+              href="#home"
+              onClick=${() => {
+                closeMenu();
+                onSelectRoomPage && onSelectRoomPage("all");
+              }}
+            >
+              Home
+            </a>
+          </li>
+          <li>
+            <a
+              href="#rooms"
+              onClick=${() => {
+                closeMenu();
+                onSelectRoomPage && onSelectRoomPage("ac");
+              }}
+            >
+              AC Rooms
+            </a>
+          </li>
+          <li>
+            <a
+              href="#rooms"
+              onClick=${() => {
+                closeMenu();
+                onSelectRoomPage && onSelectRoomPage("non-ac");
+              }}
+            >
+              Non-AC Rooms
+            </a>
+          </li>
+          <li><a href="#reviews" onClick=${closeMenu}>Reviews</a></li>
+          <li><a href="#location" onClick=${closeMenu}>Location</a></li>
           <li><a href="#contact" onClick=${closeMenu}>Contact</a></li>
         </ul>
 
         <div className="nav-actions">
+          <button type="button" className="btn btn-outline desktop-only-action" onClick=${onOpenAdmin}>
+            🛡️ Admin
+          </button>
           <button type="button" className="btn btn-outline desktop-only-action" onClick=${onOpenBookings}>
             My Bookings <span className="badge-count">${bookingCount}</span>
           </button>
@@ -432,16 +787,31 @@ function Header({
 }
 
 const HERO_SLIDES = [
+  { image: "images/hero-couple-stay.jpg", label: "Peaceful Couple Stay" },
+  { image: "images/ac-modern-view.jpg", label: "Modern AC Lounge Suite" },
   { image: "images/ac-suite.jpg", label: "Executive AC Suite" },
   { image: "images/ac-room.jpg", label: "Standard AC Room" },
   { image: "images/ac-deluxe.jpg", label: "Deluxe AC Double Room" },
   { image: "images/ac-superior.jpg", label: "Superior AC Lounge Room" },
+  { image: "images/non-ac-bright-view.jpg", label: "Colorful Non-AC Room" },
   { image: "images/non-ac-room.jpg", label: "Standard Non-AC Room" },
   { image: "images/non-ac-single.jpg", label: "Budget Non-AC Single Room" }
 ];
 
-function Hero({ onQuickFilter, onOpenDetails }) {
+const DASHBOARD_SPECIAL_FEATURES = [
+  { icon: "❄️", label: "Inverter AC & Fresh Non-AC", href: "#rooms" },
+  { icon: "⚡", label: "24/7 Power & Hot Water", href: "#facilities" },
+  { icon: "📶", label: "High-Speed Free Wi-Fi", href: "#facilities" },
+  { icon: "🌄", label: "Paderu & ASR Tour Gate", href: "#location" },
+  { icon: "🔒", label: "CCTV & Free Parking", href: "#facilities" },
+  { icon: "💬", label: "Instant WhatsApp Desk", href: "#contact" }
+];
+
+function Hero({ onQuickFilter, onQuickSearch, onOpenDetails }) {
   const [activeSlide, setActiveSlide] = useState(0);
+  const [quickCategory, setQuickCategory] = useState("all");
+  const [quickGuests, setQuickGuests] = useState(1);
+  const [quickBudget, setQuickBudget] = useState(0);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -456,6 +826,17 @@ function Hero({ onQuickFilter, onOpenDetails }) {
 
   const goNext = () => {
     setActiveSlide((prev) => (prev + 1) % HERO_SLIDES.length);
+  };
+
+  const handleQuickSearchSubmit = (e) => {
+    e.preventDefault();
+    if (onQuickSearch) {
+      onQuickSearch({
+        category: quickCategory,
+        guests: quickGuests,
+        budget: quickBudget
+      });
+    }
   };
 
   return html`
@@ -517,19 +898,77 @@ function Hero({ onQuickFilter, onOpenDetails }) {
             <a href="#gallery" className="btn btn-outline">View Room Photos</a>
           </div>
 
-          <div className="hero-photo-strip" aria-label="Featured room photos">
-            <div className="hero-thumb" onClick=${() => onOpenDetails("ac-standard")}>
-              <img src="images/ac-room.jpg" alt="Standard AC Room" />
-              <span>AC • ₹1,499</span>
+          <form className="hero-quick-book" onSubmit=${handleQuickSearchSubmit} aria-label="Quick room availability finder">
+            <div className="hero-quick-field">
+              <label htmlFor="heroQuickType">Room Type</label>
+              <select
+                id="heroQuickType"
+                value=${quickCategory}
+                onChange=${(e) => setQuickCategory(e.target.value)}
+              >
+                <option value="all">All Rooms (AC & Non-AC)</option>
+                <option value="ac">AC Rooms</option>
+                <option value="non-ac">Non-AC Rooms</option>
+              </select>
             </div>
-            <div className="hero-thumb" onClick=${() => onOpenDetails("nonac-standard")}>
-              <img src="images/non-ac-room.jpg" alt="Standard Non-AC Room" />
-              <span>Non-AC • ₹1,099</span>
+            <div className="hero-quick-field">
+              <label htmlFor="heroQuickGuests">Guests</label>
+              <select
+                id="heroQuickGuests"
+                value=${quickGuests}
+                onChange=${(e) => setQuickGuests(Number(e.target.value))}
+              >
+                <option value="1">1+ Guest</option>
+                <option value="2">2+ Guests</option>
+                <option value="3">3+ Guests</option>
+                <option value="4">4 Guests</option>
+              </select>
             </div>
-            <div className="hero-thumb" onClick=${() => onOpenDetails("ac-suite")}>
-              <img src="images/ac-suite.jpg" alt="Executive AC Suite" />
-              <span>AC Suite • ₹2,999</span>
+            <div className="hero-quick-field">
+              <label htmlFor="heroQuickBudget">Max Tariff</label>
+              <select
+                id="heroQuickBudget"
+                value=${quickBudget}
+                onChange=${(e) => setQuickBudget(Number(e.target.value))}
+              >
+                <option value="0">Any Price</option>
+                <option value="1500">Under ₹1,500</option>
+                <option value="2200">Under ₹2,200</option>
+                <option value="3000">Under ₹3,000</option>
+              </select>
             </div>
+            <button type="submit" className="btn btn-accent hero-quick-submit">
+              Search Rooms →
+            </button>
+          </form>
+
+          <div className="hero-photo-strip" aria-label="Featured room photos in 3D view">
+            ${[
+              { id: "ac-standard", img: "images/ac-room.jpg", alt: "Standard AC Room", label: "AC • ₹1,499" },
+              { id: "nonac-standard", img: "images/non-ac-room.jpg", alt: "Standard Non-AC Room", label: "Non-AC • ₹1,099" },
+              { id: "ac-suite", img: "images/ac-suite.jpg", alt: "Executive AC Suite", label: "AC Suite • ₹2,999" }
+            ].map((item) => html`
+              <div
+                key=${item.id}
+                className="hero-thumb hero-thumb-3d"
+                onClick=${() => onOpenDetails(item.id)}
+                onMouseMove=${(e) => {
+                  const rect = e.currentTarget.getBoundingClientRect();
+                  const rx = -((e.clientY - rect.top) / rect.height - 0.5) * 20;
+                  const ry = ((e.clientX - rect.left) / rect.width - 0.5) * 24;
+                  e.currentTarget.style.setProperty("--rx", `${rx.toFixed(1)}deg`);
+                  e.currentTarget.style.setProperty("--ry", `${ry.toFixed(1)}deg`);
+                }}
+                onMouseLeave=${(e) => {
+                  e.currentTarget.style.removeProperty("--rx");
+                  e.currentTarget.style.removeProperty("--ry");
+                }}
+              >
+                <img src=${item.img} alt=${item.alt} />
+                <div className="hero-thumb-3d-shine" aria-hidden="true"></div>
+                <span>${item.label}</span>
+              </div>
+            `)}
           </div>
 
           <div className="hero-stats">
@@ -552,13 +991,42 @@ function Hero({ onQuickFilter, onOpenDetails }) {
   `;
 }
 
-function DashboardDrawer({ isOpen, rooms, bookings, onClose, onOpenBooking, onOpenBookings }) {
+function DashboardDrawer({
+  isOpen,
+  rooms,
+  bookings,
+  notifications,
+  backendOnline,
+  apiBase,
+  lanUrls,
+  onSaveApiBase,
+  onCheckReminders,
+  onOpenAdmin,
+  onClose,
+  onOpenBooking,
+  onOpenBookings
+}) {
+  const [apiInput, setApiInput] = useState(apiBase || "");
+  const [testingApi, setTestingApi] = useState(false);
+
+  useEffect(() => {
+    setApiInput(apiBase || (window.location.origin !== "null" ? window.location.origin : "http://localhost:3000"));
+  }, [apiBase, isOpen]);
+
   const bookedIds = useMemo(() => new Set(bookings.map((b) => b.roomId)), [bookings]);
   if (!isOpen) return null;
 
   const acCount = rooms.filter((r) => r.category === "ac").length;
   const nonAcCount = rooms.filter((r) => r.category === "non-ac").length;
   const availableCount = rooms.filter((r) => !bookedIds.has(r.id)).length;
+
+  const handleApiSubmit = async (e) => {
+    e.preventDefault();
+    if (!onSaveApiBase || testingApi) return;
+    setTestingApi(true);
+    await onSaveApiBase(apiInput);
+    setTestingApi(false);
+  };
 
   return html`
     <div
@@ -575,7 +1043,9 @@ function DashboardDrawer({ isOpen, rooms, bookings, onClose, onOpenBooking, onOp
             <h2>SK Rooms Dashboard</h2>
           </div>
           <div style=${{ display: "flex", alignItems: "center", gap: "8px" }}>
-            <span className="dash-live-pill">● 24/7 Open</span>
+            <span className="dash-live-pill">
+              ${backendOnline ? "● Backend Connected" : "● 24/7 Local Ready"}
+            </span>
             <button type="button" className="close-btn" aria-label="Close Dashboard" onClick=${onClose}>
               ✕
             </button>
@@ -605,12 +1075,146 @@ function DashboardDrawer({ isOpen, rooms, bookings, onClose, onOpenBooking, onOp
             <strong>${bookings.length}</strong>
             <small>Click to manage →</small>
           </button>
-          <div className="dash-kpi kpi-gold">
-            <span>Starting Tariff</span>
-            <strong>₹799</strong>
-            <small>AC from ₹1,499</small>
-          </div>
+          <button
+            type="button"
+            className="dash-kpi kpi-gold dash-kpi-btn"
+            onClick=${() => {
+              onClose();
+              onOpenAdmin && onOpenAdmin();
+            }}
+          >
+            <span>🛡️ Admin Panel</span>
+            <strong>Manage</strong>
+            <small>Revenue, cash & reviews →</small>
+          </button>
         </div>
+
+        <div className="dash-board-head">
+          <span>✨ Special Features</span>
+          <a href="#facilities" onClick=${onClose}>All Facilities →</a>
+        </div>
+
+        <div className="dash-features-grid">
+          ${DASHBOARD_SPECIAL_FEATURES.map(
+            (feat) => html`
+              <a
+                key=${feat.label}
+                href=${feat.href}
+                className="dash-feature-card"
+                onClick=${onClose}
+              >
+                <span className="dash-feature-icon">${feat.icon}</span>
+                <strong>${feat.label}</strong>
+              </a>
+            `
+          )}
+        </div>
+
+        <div className="dash-board-head">
+          <span>🔌 Backend API URL</span>
+          <span>${backendOnline ? "SQLite Active" : "Offline"}</span>
+        </div>
+
+        <form className="dash-api-box" onSubmit=${handleApiSubmit}>
+          <input
+            type="url"
+            className="dash-api-input"
+            placeholder="http://192.168.1.10:3000 or https://your-api-url"
+            value=${apiInput}
+            onChange=${(e) => setApiInput(e.target.value)}
+            aria-label="Backend API URL"
+          />
+          <div className="dash-api-actions">
+            <button type="submit" className="btn btn-primary dash-book-btn" disabled=${testingApi}>
+              ${testingApi ? "Testing..." : "Save & Connect"}
+            </button>
+            <button
+              type="button"
+              className="btn btn-outline dash-book-btn"
+              onClick=${async () => {
+                if (!onSaveApiBase || testingApi) return;
+                setTestingApi(true);
+                await onSaveApiBase("");
+                setTestingApi(false);
+              }}
+            >
+              Reset
+            </button>
+          </div>
+          ${Array.isArray(lanUrls) && lanUrls.length > 0
+            ? html`
+                <div className="dash-api-urls">
+                  <small>Wi-Fi / Android Phone URL:</small>
+                  ${lanUrls.map(
+                    (u) => html`
+                      <button
+                        key=${u}
+                        type="button"
+                        className="dash-api-chip"
+                        onClick=${() => setApiInput(u)}
+                      >
+                        ${u}
+                      </button>
+                    `
+                  )}
+                </div>
+              `
+            : html`
+                <p className="dash-api-note">
+                  Use your PC Wi-Fi IP (e.g. <code>http://192.168.x.x:3000</code>) or hosted backend URL.
+                </p>
+              `}
+        </form>
+
+        <div className="dash-board-head">
+          <span>🔔 Email & SMS Notifications</span>
+          <button
+            type="button"
+            className="btn btn-outline dash-book-btn"
+            onClick=${onCheckReminders}
+          >
+            ⏰ Check Reminders
+          </button>
+        </div>
+
+        ${Array.isArray(notifications) && notifications.length > 0
+          ? html`
+              <div className="notif-list">
+                ${notifications.slice(0, 6).map(
+                  (notif) => html`
+                    <div key=${notif.id} className="notif-card">
+                      <div className="notif-card-head">
+                        <span className=${`notif-type-badge type-${notif.type}`}>
+                          ${NOTIFICATION_LABELS[notif.type] || notif.type}
+                        </span>
+                        <span className="dash-status open">${notif.status || "Sent"}</span>
+                      </div>
+                      <span className="notif-card-title">${notif.subject}</span>
+                      <p className="notif-card-msg">${notif.message}</p>
+                      <div className="notif-mini-actions">
+                        <a
+                          href=${getSmsUrl(notif.recipientPhone, notif.message)}
+                          className="notif-mini-link"
+                        >
+                          📱 SMS ${notif.recipientPhone || "Guest"}
+                        </a>
+                        <a
+                          href=${getEmailUrl(notif.subject, notif.message, notif.recipientEmail || OWNER_EMAIL)}
+                          className="notif-mini-link"
+                        >
+                          ✉️ Email
+                        </a>
+                      </div>
+                    </div>
+                  `
+                )}
+              </div>
+            `
+          : html`
+              <p className="dash-api-note" style=${{ marginBottom: "14px" }}>
+                Booking confirmations, cancellations, check-in reminders & payment alerts appear here.
+              </p>
+            `}
 
         <div className="dash-board-head">
           <span>All Rooms Live Status</span>
@@ -651,35 +1255,65 @@ function DashboardDrawer({ isOpen, rooms, bookings, onClose, onOpenBooking, onOp
 }
 
 function RoomCard({ room, isBooked, onOpenDetails, onOpenBooking }) {
-  const [activePhoto, setActivePhoto] = useState(room.image);
+  const [activeViewIdx, setActiveViewIdx] = useState(0);
   const badgeClass = room.category === "ac" ? "ac" : "non-ac";
   const cardClass = room.category === "ac" ? "ac-card" : "nonac-card";
   const bookBtnClass = room.category === "ac" ? "btn-primary" : "btn-emerald";
-  const photos = room.photos || [room.image];
+  const views = useMemo(() => getRoomViews(room), [room]);
+  const currentView = views[activeViewIdx] || views[0];
+
+  const cycleView = (e, step) => {
+    e.stopPropagation();
+    setActiveViewIdx((prev) => (prev + step + views.length) % views.length);
+  };
 
   return html`
     <article className=${`room-card ${cardClass}`}>
       <div className="room-media" onClick=${() => onOpenDetails(room.id)}>
-        <img src=${activePhoto} alt=${room.name} loading="lazy" />
+        <img src=${currentView.src} alt=${`${room.name} - ${currentView.label}`} loading="lazy" />
         <div className="room-badges">
           <span className=${`type-badge ${badgeClass}`}>${room.categoryLabel}</span>
           <span className=${`status-badge ${isBooked ? "booked" : ""}`}>
             ${isBooked ? "Booked" : "Available"}
           </span>
         </div>
+        <div className="room-view-overlay">
+          <span className="room-view-badge">
+            ${activeViewIdx + 1}/${views.length} • ${currentView.label}
+          </span>
+          <div className="room-view-arrows">
+            <button
+              type="button"
+              className="room-view-arrow"
+              aria-label=${`Previous photo view of ${room.name}`}
+              onClick=${(e) => cycleView(e, -1)}
+            >
+              ‹
+            </button>
+            <button
+              type="button"
+              className="room-view-arrow"
+              aria-label=${`Next photo view of ${room.name}`}
+              onClick=${(e) => cycleView(e, 1)}
+            >
+              ›
+            </button>
+          </div>
+        </div>
       </div>
 
-      <div className="card-photo-thumbs" aria-label=${`${room.name} photos`}>
-        ${photos.map(
-          (photoUrl, idx) => html`
+      <div className="card-photo-thumbs card-photo-views-4" aria-label=${`${room.name} 4 photo views`}>
+        ${views.map(
+          (view, idx) => html`
             <button
               key=${`${room.id}-thumb-${idx}`}
               type="button"
-              className=${`thumb-btn ${activePhoto === photoUrl ? "active" : ""}`}
-              onClick=${() => setActivePhoto(photoUrl)}
-              aria-label=${`View photo ${idx + 1} of ${room.name}`}
+              className=${`thumb-btn thumb-view-btn ${activeViewIdx === idx ? "active" : ""}`}
+              onClick=${() => setActiveViewIdx(idx)}
+              aria-label=${`View ${view.label} of ${room.name}`}
             >
-              <img src=${photoUrl} alt=${`${room.name} view ${idx + 1}`} loading="lazy" />
+              <img src=${view.src} alt=${`${room.name} ${view.label}`} loading="lazy" />
+              <span className="thumb-view-label">${view.label.split(" ")[0]}</span>
             </button>
           `
         )}
@@ -704,6 +1338,19 @@ function RoomCard({ room, isBooked, onOpenDetails, onOpenBooking }) {
             (item) => html`<span key=${item} className="amenity-chip">${item}</span>`
           )}
         </div>
+
+        ${Array.isArray(room.specialFeatures) && room.specialFeatures.length > 0
+          ? html`
+              <div className="room-special-box">
+                <span className="room-special-title">✨ Special Features</span>
+                <ul className="room-special-list">
+                  ${room.specialFeatures.map(
+                    (feat) => html`<li key=${feat}>${feat}</li>`
+                  )}
+                </ul>
+              </div>
+            `
+          : null}
 
         <div className="room-footer">
           <div className="price-block">
@@ -742,6 +1389,15 @@ function RoomsSection({
   onSortChange,
   rooms,
   bookings,
+  availCheckIn,
+  availCheckOut,
+  onAvailCheckInChange,
+  onAvailCheckOutChange,
+  onCheckAvailability,
+  onResetAvailability,
+  unavailableRoomIds,
+  availabilityLabel,
+  checkingAvailability,
   onOpenDetails,
   onOpenBooking,
   onResetFilters
@@ -750,15 +1406,126 @@ function RoomsSection({
     <section className="section" id="rooms">
       <div className="container">
         <div className="section-header">
-          <span className="eyebrow">Our Accommodations</span>
-          <h2 className="section-title">Choose Your AC or Non-AC Room</h2>
+          <span className="eyebrow">
+            ${filter === "ac" ? "AC Room Page" : filter === "non-ac" ? "Non-AC Room Page" : "Our Accommodations"}
+          </span>
+          <h2 className="section-title">
+            ${filter === "ac"
+              ? "❄️ Luxury AC Rooms — Inverter Split Cooling"
+              : filter === "non-ac"
+              ? "🌿 Comfortable Non-AC Rooms — Budget Friendly"
+              : "Choose Your AC or Non-AC Room"}
+          </h2>
           <p className="section-subtitle">
-            Search rooms by name, guest capacity, budget, or amenities and book online instantly.
+            Switch between dedicated AC & Non-AC room pages, check live date-range room availability, and book online.
           </p>
+        </div>
+
+        <div className="page-switch-bar" role="navigation" aria-label="Room category pages">
+          <button
+            type="button"
+            className=${`page-switch-pill ${filter === "all" ? "active-home" : ""}`}
+            onClick=${() => onFilterChange("all")}
+          >
+            🏨 All Rooms Page (8)
+          </button>
+          <button
+            type="button"
+            className=${`page-switch-pill ${filter === "ac" ? "active-ac" : ""}`}
+            onClick=${() => onFilterChange("ac")}
+          >
+            ❄️ AC Rooms Page (4)
+          </button>
+          <button
+            type="button"
+            className=${`page-switch-pill ${filter === "non-ac" ? "active-nonac" : ""}`}
+            onClick=${() => onFilterChange("non-ac")}
+          >
+            🌿 Non-AC Rooms Page (4)
+          </button>
         </div>
       </div>
 
       <div className="rooms-left-wrap">
+        ${filter === "ac" || filter === "non-ac"
+          ? html`
+              <div className=${`room-page-banner ${filter === "ac" ? "ac-banner" : "nonac-banner"}`}>
+                <div>
+                  <h3>
+                    ${filter === "ac"
+                      ? "Air-Conditioned Rooms & Family Suite (₹1,499 – ₹2,999)"
+                      : "Fresh Airy Non-AC Rooms (₹799 – ₹1,499)"}
+                  </h3>
+                  <p>
+                    ${filter === "ac"
+                      ? "Includes whisper-quiet inverter split AC, Smart TV, attached 24-hr hot-water bathroom, high-speed Wi-Fi, and 4-angle room tour."
+                      : "Includes high-speed ceiling fan, cross-ventilation windows, free Wi-Fi, attached bath, and instant cash/UPI booking."}
+                  </p>
+                </div>
+                <button type="button" className="btn btn-outline" onClick=${() => onFilterChange("all")}>
+                  ← View Both AC & Non-AC
+                </button>
+              </div>
+            `
+          : null}
+
+        <form
+          className="availability-checker-bar"
+          onSubmit=${(e) => {
+            e.preventDefault();
+            onCheckAvailability && onCheckAvailability();
+          }}
+          aria-label="Check room availability for dates"
+        >
+          <div className="avail-field">
+            <label htmlFor="availCheckIn">Check-in Date</label>
+            <input
+              type="date"
+              id="availCheckIn"
+              value=${availCheckIn}
+              onChange=${(e) => onAvailCheckInChange(e.target.value)}
+            />
+          </div>
+          <div className="avail-field">
+            <label htmlFor="availCheckOut">Check-out Date</label>
+            <input
+              type="date"
+              id="availCheckOut"
+              min=${availCheckIn}
+              value=${availCheckOut}
+              onChange=${(e) => onAvailCheckOutChange(e.target.value)}
+            />
+          </div>
+          <div className="avail-field">
+            <label htmlFor="availGuests">Guests</label>
+            <select
+              id="availGuests"
+              value=${minGuests}
+              onChange=${(e) => onMinGuestsChange(Number(e.target.value))}
+            >
+              <option value="1">1+ Guest</option>
+              <option value="2">2+ Guests</option>
+              <option value="3">3+ Guests</option>
+              <option value="4">4 Guests</option>
+            </select>
+          </div>
+          <button type="submit" className="btn btn-emerald" disabled=${checkingAvailability}>
+            ${checkingAvailability ? "Checking..." : "📅 Check Availability"}
+          </button>
+          <button type="button" className="btn btn-outline" onClick=${onResetAvailability}>
+            Reset
+          </button>
+        </form>
+
+        ${availabilityLabel
+          ? html`
+              <div className="avail-status-banner">
+                <span>✓ ${availabilityLabel}</span>
+                <small>Rooms occupied on these dates are marked Booked; all green rooms can be booked right now.</small>
+              </div>
+            `
+          : null}
+
         <div className="rooms-toolbar">
           <div className="filter-tabs" role="tablist" aria-label="Room category filter">
             <button
@@ -869,7 +1636,9 @@ function RoomsSection({
                     <${RoomCard}
                       key=${room.id}
                       room=${room}
-                      isBooked=${bookings.some((b) => b.roomId === room.id)}
+                      isBooked=${unavailableRoomIds
+                        ? unavailableRoomIds.has(room.id)
+                        : bookings.some((b) => b.roomId === room.id)}
                       onOpenDetails=${onOpenDetails}
                       onOpenBooking=${onOpenBooking}
                     />
@@ -1108,6 +1877,184 @@ function LocationSection() {
   `;
 }
 
+function ReviewsSection({ reviews, currentUser, onSubmitReview }) {
+  const [catFilter, setCatFilter] = useState("all");
+  const [guestName, setGuestName] = useState(currentUser ? currentUser.name : "");
+  const [roomId, setRoomId] = useState("ac-standard");
+  const [rating, setRating] = useState(5);
+  const [comment, setComment] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+
+  useEffect(() => {
+    if (currentUser && !guestName) {
+      setGuestName(currentUser.name);
+    }
+  }, [currentUser]);
+
+  const filteredReviews = useMemo(
+    () =>
+      reviews.filter((r) => catFilter === "all" || r.category === catFilter),
+    [reviews, catFilter]
+  );
+
+  const avgRating = useMemo(() => {
+    if (!reviews.length) return "5.0";
+    const sum = reviews.reduce((s, r) => s + Number(r.rating || 5), 0);
+    return (sum / reviews.length).toFixed(1);
+  }, [reviews]);
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (submitting || guestName.trim().length < 2 || comment.trim().length < 4) return;
+    setSubmitting(true);
+    const ok = await onSubmitReview({
+      guestName: guestName.trim(),
+      roomId,
+      rating,
+      comment: comment.trim()
+    });
+    setSubmitting(false);
+    if (ok) {
+      setComment("");
+      setRating(5);
+    }
+  };
+
+  return html`
+    <section className="section section-alt" id="reviews">
+      <div className="container">
+        <div className="section-header">
+          <span className="eyebrow">Verified Guest Feedback</span>
+          <h2 className="section-title">Customer Reviews & Ratings</h2>
+          <p className="section-subtitle">
+            Read real guest feedback from AC & Non-AC stays at SK Rooms Paderu, or leave your own rating.
+          </p>
+        </div>
+
+        <div className="reviews-summary-bar">
+          <div className="reviews-score">
+            <strong>${avgRating} ★</strong>
+            <div>
+              <strong style=${{ fontSize: "1rem", color: "#ffffff" }}>Guest Satisfaction</strong>
+              <span>Based on ${reviews.length} verified reviews</span>
+            </div>
+          </div>
+
+          <div className="filter-tabs" role="tablist" aria-label="Filter customer reviews">
+            <button
+              type="button"
+              className=${`tab-btn ${catFilter === "all" ? "active" : ""}`}
+              onClick=${() => setCatFilter("all")}
+            >
+              All Reviews
+            </button>
+            <button
+              type="button"
+              className=${`tab-btn ${catFilter === "ac" ? "active" : ""}`}
+              data-filter="ac"
+              onClick=${() => setCatFilter("ac")}
+            >
+              AC Stays
+            </button>
+            <button
+              type="button"
+              className=${`tab-btn ${catFilter === "non-ac" ? "active" : ""}`}
+              data-filter="non-ac"
+              onClick=${() => setCatFilter("non-ac")}
+            >
+              Non-AC Stays
+            </button>
+          </div>
+        </div>
+
+        <div className="reviews-layout">
+          <div className="reviews-grid">
+            ${filteredReviews.map(
+              (rev) => html`
+                <article key=${rev.id} className="review-card">
+                  <div className="review-card-head">
+                    <div>
+                      <strong>${rev.guestName}</strong>
+                      <div className="review-room-tag">${rev.roomName || "SK Rooms Stay"}</div>
+                    </div>
+                    <span className="review-stars" aria-label=${`${rev.rating} out of 5 stars`}>
+                      ${"★".repeat(Number(rev.rating || 5))}${"☆".repeat(5 - Number(rev.rating || 5))}
+                    </span>
+                  </div>
+                  <p className="review-comment">“${rev.comment}”</p>
+                </article>
+              `
+            )}
+          </div>
+
+          <form className="review-form-card quick-form" onSubmit=${handleSubmit}>
+            <h3 style=${{ color: "#ffffff", fontFamily: "'Playfair Display', serif", fontSize: "1.22rem" }}>
+              ✍️ Write a Customer Review
+            </h3>
+            <div className="field">
+              <label htmlFor="reviewGuestName">Your Name</label>
+              <input
+                type="text"
+                id="reviewGuestName"
+                placeholder="Enter your name"
+                required
+                minLength="2"
+                value=${guestName}
+                onChange=${(e) => setGuestName(e.target.value)}
+              />
+            </div>
+            <div className="field">
+              <label htmlFor="reviewRoomSelect">Room Stayed In</label>
+              <select
+                id="reviewRoomSelect"
+                value=${roomId}
+                onChange=${(e) => setRoomId(e.target.value)}
+              >
+                ${ROOMS.map(
+                  (r) => html`<option key=${r.id} value=${r.id}>Room ${r.roomNumber} • ${r.name}</option>`
+                )}
+              </select>
+            </div>
+            <div className="field">
+              <label>Your Star Rating</label>
+              <div className="star-picker">
+                ${[1, 2, 3, 4, 5].map(
+                  (star) => html`
+                    <button
+                      key=${star}
+                      type="button"
+                      className=${`star-pick-btn ${rating >= star ? "active" : ""}`}
+                      onClick=${() => setRating(star)}
+                      aria-label=${`Rate ${star} stars`}
+                    >
+                      ${star}★
+                    </button>
+                  `
+                )}
+              </div>
+            </div>
+            <div className="field">
+              <label htmlFor="reviewComment">Review Comment</label>
+              <textarea
+                id="reviewComment"
+                rows="3"
+                placeholder="Share your experience with cleanliness, AC cooling, check-in, or service..."
+                required
+                minLength="4"
+                value=${comment}
+                onChange=${(e) => setComment(e.target.value)}
+              />
+            </div>
+            <button type="submit" className="btn btn-accent" disabled=${submitting}>
+              ${submitting ? "Publishing Review..." : "Submit Review"}
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
 function ContactSection({ onNotify }) {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -1243,15 +2190,20 @@ function ContactSection({ onNotify }) {
 }
 
 function DetailsModal({ room, onClose, onBook }) {
-  const [activePhoto, setActivePhoto] = useState("");
+  const [activeViewIdx, setActiveViewIdx] = useState(0);
 
   useEffect(() => {
-    if (room) setActivePhoto(room.image);
+    if (room) setActiveViewIdx(0);
   }, [room]);
 
   if (!room) return null;
   const badgeClass = room.category === "ac" ? "ac" : "non-ac";
-  const photos = room.photos || [room.image];
+  const views = getRoomViews(room);
+  const currentView = views[activeViewIdx] || views[0];
+
+  const cycleView = (step) => {
+    setActiveViewIdx((prev) => (prev + step + views.length) % views.length);
+  };
 
   return html`
     <div
@@ -1267,17 +2219,43 @@ function DetailsModal({ room, onClose, onBook }) {
           <button type="button" className="close-btn" aria-label="Close" onClick=${onClose}>✕</button>
         </div>
         <div className="modal-body">
-          <img src=${activePhoto || room.image} alt=${room.name} className="details-image" />
-          <div className="modal-photo-thumbs">
-            ${photos.map(
-              (photoUrl, idx) => html`
+          <div className="details-view-stage">
+            <img
+              src=${currentView.src}
+              alt=${`${room.name} - ${currentView.label}`}
+              className="details-image"
+            />
+            <span className="room-view-badge details-view-counter">
+              View ${activeViewIdx + 1} of ${views.length} • ${currentView.label}
+            </span>
+            <button
+              type="button"
+              className="details-stage-arrow left"
+              aria-label="Previous room view"
+              onClick=${() => cycleView(-1)}
+            >
+              ‹
+            </button>
+            <button
+              type="button"
+              className="details-stage-arrow right"
+              aria-label="Next room view"
+              onClick=${() => cycleView(1)}
+            >
+              ›
+            </button>
+          </div>
+          <div className="modal-photo-views-4">
+            ${views.map(
+              (view, idx) => html`
                 <button
                   key=${`detail-thumb-${idx}`}
                   type="button"
-                  className=${`thumb-btn ${(activePhoto || room.image) === photoUrl ? "active" : ""}`}
-                  onClick=${() => setActivePhoto(photoUrl)}
+                  className=${`thumb-btn thumb-view-btn ${activeViewIdx === idx ? "active" : ""}`}
+                  onClick=${() => setActiveViewIdx(idx)}
                 >
-                  <img src=${photoUrl} alt=${`${room.name} photo ${idx + 1}`} />
+                  <img src=${view.src} alt=${`${room.name} ${view.label}`} />
+                  <span className="thumb-view-label">${view.label}</span>
                 </button>
               `
             )}
@@ -1297,11 +2275,23 @@ function DetailsModal({ room, onClose, onBook }) {
           <h4 style=${{ fontSize: "0.92rem", color: "#ffffff", marginBottom: "8px" }}>
             Room Amenities
           </h4>
-          <div className="amenity-list" style=${{ marginBottom: "20px" }}>
+          <div className="amenity-list" style=${{ marginBottom: "16px" }}>
             ${room.amenities.map(
               (item) => html`<span key=${item} className="amenity-chip">${item}</span>`
             )}
           </div>
+          ${Array.isArray(room.specialFeatures) && room.specialFeatures.length > 0
+            ? html`
+                <div className="room-special-box modal-special-box">
+                  <span className="room-special-title">✨ Special Features</span>
+                  <ul className="room-special-list">
+                    ${room.specialFeatures.map(
+                      (feat) => html`<li key=${feat}>${feat}</li>`
+                    )}
+                  </ul>
+                </div>
+              `
+            : null}
           <button type="button" className="btn btn-accent" style=${{ width: "100%" }} onClick=${() => onBook(room.id)}>
             Proceed to Book This Room
           </button>
@@ -1311,7 +2301,7 @@ function DetailsModal({ room, onClose, onBook }) {
   `;
 }
 
-function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onClose, onConfirm }) {
+function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onClose, onConfirm, onSendNotification, onOpenReceipt }) {
   const [guestName, setGuestName] = useState("");
   const [guestPhone, setGuestPhone] = useState("");
   const [guestEmail, setGuestEmail] = useState("");
@@ -1319,10 +2309,12 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
   const [checkIn, setCheckIn] = useState(defaultCheckIn);
   const [checkOut, setCheckOut] = useState(defaultCheckOut);
   const [requests, setRequests] = useState("");
-  const [paymentMode, setPaymentMode] = useState("UPI / GPay / PhonePe");
+  const [paymentMode, setPaymentMode] = useState("UPI Payment");
+  const [paymentRef, setPaymentRef] = useState("");
   const [notifyVia, setNotifyVia] = useState("whatsapp");
   const [confirmedBooking, setConfirmedBooking] = useState(null);
   const [activePhoto, setActivePhoto] = useState("");
+  const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
 
   useEffect(() => {
@@ -1331,7 +2323,10 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
       setCheckIn(defaultCheckIn);
       setCheckOut(defaultCheckOut);
       setActivePhoto(room.image);
+      setPaymentMode("UPI Payment");
+      setPaymentRef("");
       setConfirmedBooking(null);
+      setSubmitting(false);
       setError("");
       if (currentUser) {
         setGuestName(currentUser.name || "");
@@ -1352,12 +2347,24 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
 
   if (!room) return null;
 
+  const handleCheckInChange = (nextCheckIn) => {
+    setCheckIn(nextCheckIn);
+    if (nextCheckIn && (!checkOut || calculateNights(nextCheckIn, checkOut) <= 0)) {
+      const nextDate = new Date(`${nextCheckIn}T00:00:00`);
+      if (!Number.isNaN(nextDate.getTime())) {
+        nextDate.setDate(nextDate.getDate() + 1);
+        setCheckOut(formatDateInput(nextDate));
+      }
+    }
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (submitting) return;
     setError("");
 
-    if (pricing.nights <= 0) {
-      setError("Please choose a check-out date after the check-in date.");
+    if (guestName.trim().length < 2) {
+      setError("Please enter your full name.");
       return;
     }
 
@@ -1367,19 +2374,33 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
       return;
     }
 
+    const emailTrimmed = guestEmail.trim();
+    if (emailTrimmed && !emailTrimmed.includes("@")) {
+      setError("Please enter a valid email address or leave it blank.");
+      return;
+    }
+
+    if (pricing.nights <= 0) {
+      setError("Please choose a check-out date after the check-in date.");
+      return;
+    }
+
     const bookingPayload = {
       roomId: room.id,
       guestName: guestName.trim(),
       guestPhone: guestPhone.trim(),
-      guestEmail: guestEmail.trim(),
+      guestEmail: emailTrimmed,
       guests: Number(guests),
       checkIn,
       checkOut,
       paymentMode,
+      paymentRef: paymentRef.trim(),
       requests: requests.trim()
     };
 
+    setSubmitting(true);
     let newBooking = null;
+    let serverNotifications = null;
     try {
       const apiRes = await apiRequest("/api/bookings", {
         method: "POST",
@@ -1387,17 +2408,23 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
       });
       if (apiRes && apiRes.booking) {
         newBooking = apiRes.booking;
+        if (Array.isArray(apiRes.notifications)) {
+          serverNotifications = apiRes.notifications;
+        }
       }
     } catch (err) {
-      if (!err.message.includes("Failed to fetch")) {
+      if (err.status && err.status >= 400 && err.status < 500) {
+        setSubmitting(false);
         setError(err.message);
         return;
       }
     }
 
     if (!newBooking) {
+      const bookingNum = Math.floor(1000 + Math.random() * 9000);
+      const isCash = paymentMode.toLowerCase().includes("cash") || paymentMode.toLowerCase().includes("desk");
       newBooking = {
-        bookingId: `SKR-${Math.floor(1000 + Math.random() * 9000)}`,
+        bookingId: `SKR-${bookingNum}`,
         roomId: room.id,
         roomName: `${room.name} (Room ${room.roomNumber})`,
         category: room.category,
@@ -1405,6 +2432,9 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
         ...bookingPayload,
         nights: pricing.nights,
         total: pricing.total,
+        paymentStatus: isCash ? "Pay Cash at Desk" : "Paid",
+        paymentRef: paymentRef.trim() || (isCash ? `CASH-DUE-${bookingNum}` : `UTR${Date.now().toString().slice(-8)}`),
+        receiptNo: `RCPT-${bookingNum}`,
         statusStep: 1,
         createdAt: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })
       };
@@ -1419,7 +2449,7 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
       category: newBooking.categoryLabel,
       guestName: newBooking.guestName,
       phone: newBooking.guestPhone,
-      email: newBooking.guestEmail,
+      email: newBooking.guestEmail || "Not provided",
       guests: newBooking.guests,
       checkIn: newBooking.checkIn,
       checkOut: newBooking.checkOut,
@@ -1428,17 +2458,27 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
       specialRequests: newBooking.requests || "None"
     });
 
-    if (notifyVia === "whatsapp") {
-      window.open(getWhatsAppUrl(msgText), "_blank", "noopener,noreferrer");
-    } else if (notifyVia === "email") {
-      window.location.href = getEmailUrl(
-        `Room Booking ${newBooking.bookingId} - ${newBooking.roomName}`,
-        msgText
-      );
-    }
-
-    onConfirm(newBooking);
+    setSubmitting(false);
+    onConfirm(newBooking, serverNotifications);
     setConfirmedBooking(newBooking);
+
+    if (notifyVia === "whatsapp") {
+      try {
+        window.open(getWhatsAppUrl(msgText), "_blank", "noopener,noreferrer");
+      } catch {
+        // Ignore popup blocks; confirmation screen already displays WhatsApp link
+      }
+    } else if (notifyVia === "email") {
+      try {
+        window.open(
+          getEmailUrl(`Room Booking ${newBooking.bookingId} - ${newBooking.roomName}`, msgText),
+          "_blank",
+          "noopener,noreferrer"
+        );
+      } catch {
+        // Ignore popup blocks; confirmation screen already displays Email link
+      }
+    }
   };
 
   return html`
@@ -1460,7 +2500,9 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
           ${confirmedBooking
             ? html`
                 <div className="confirm-box">
-                  <span className="confirm-badge">✓ Reservation Saved</span>
+                  <span className="confirm-badge">
+                    ✓ Reservation Saved • ${confirmedBooking.receiptNo || `RCPT-${confirmedBooking.bookingId.replace(/^SKR-/, "")}`}
+                  </span>
                   <h4>Booking ID: ${confirmedBooking.bookingId}</h4>
                   <p>
                     ${confirmedBooking.roomName} • ${confirmedBooking.checkIn} to{" "}
@@ -1468,8 +2510,60 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
                     ${confirmedBooking.nights === 1 ? "night" : "nights"})
                   </p>
                   <p style=${{ fontWeight: 800, color: "#ffffff", marginTop: "6px" }}>
-                    Total: ${formatINR(confirmedBooking.total)}
+                    Total: ${formatINR(confirmedBooking.total)} • ${confirmedBooking.paymentMode} (
+                    ${confirmedBooking.paymentStatus || "Paid"})
                   </p>
+                </div>
+
+                <div className="notify-actions" style=${{ marginBottom: "12px" }}>
+                  <button
+                    type="button"
+                    className="btn btn-emerald"
+                    onClick=${() => onOpenReceipt && onOpenReceipt(confirmedBooking)}
+                  >
+                    🧾 View / Print Payment Receipt
+                  </button>
+                </div>
+
+                <div className="confirm-notif-strip">
+                  <strong>🔔 Email & SMS Notifications Queued</strong>
+                  <div className="notif-type-row">
+                    <span className="notif-type-badge type-booking_confirmation">
+                      ✓ Booking Confirmation
+                    </span>
+                    ${!String(confirmedBooking.paymentMode || "").toLowerCase().includes("desk")
+                      ? html`
+                          <span className="notif-type-badge type-payment_confirmation">
+                            ✓ Payment Confirmation (${confirmedBooking.paymentMode})
+                          </span>
+                        `
+                      : null}
+                  </div>
+                  <div className="notif-mini-actions">
+                    <a
+                      href=${getSmsUrl(
+                        confirmedBooking.guestPhone,
+                        buildNotificationContent("booking_confirmation", confirmedBooking).message
+                      )}
+                      className="notif-mini-link"
+                    >
+                      📱 Send SMS Confirmation
+                    </a>
+                    <button
+                      type="button"
+                      className="notif-mini-link"
+                      onClick=${() => onSendNotification && onSendNotification(confirmedBooking, "checkin_reminder")}
+                    >
+                      ⏰ Send Check-In Reminder
+                    </button>
+                    <button
+                      type="button"
+                      className="notif-mini-link"
+                      onClick=${() => onSendNotification && onSendNotification(confirmedBooking, "payment_confirmation")}
+                    >
+                      💳 Send Payment Receipt
+                    </button>
+                  </div>
                 </div>
 
                 <p style=${{ fontSize: "0.88rem", color: "var(--text-muted)", marginBottom: "12px" }}>
@@ -1503,22 +2597,23 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
             : html`
                 <div className="booking-photo-preview">
                   <img src=${activePhoto || room.image} alt=${room.name} className="booking-preview-main" />
-                  <div className="modal-photo-thumbs">
-                    ${(room.photos || [room.image]).map(
-                      (photoUrl, idx) => html`
+                  <div className="modal-photo-views-4">
+                    ${getRoomViews(room).map(
+                      (view, idx) => html`
                         <button
                           key=${`book-thumb-${idx}`}
                           type="button"
-                          className=${`thumb-btn ${(activePhoto || room.image) === photoUrl ? "active" : ""}`}
-                          onClick=${() => setActivePhoto(photoUrl)}
+                          className=${`thumb-btn thumb-view-btn ${(activePhoto || room.image) === view.src ? "active" : ""}`}
+                          onClick=${() => setActivePhoto(view.src)}
                         >
-                          <img src=${photoUrl} alt=${`${room.name} photo ${idx + 1}`} />
+                          <img src=${view.src} alt=${`${room.name} ${view.label}`} />
+                          <span className="thumb-view-label">${view.label}</span>
                         </button>
                       `
                     )}
                   </div>
                 </div>
-                <form className="quick-form" onSubmit=${handleSubmit}>
+                <form className="quick-form" noValidate onSubmit=${handleSubmit}>
             <div className="field">
               <label htmlFor="bookingRoomName">Selected Room</label>
               <input
@@ -1557,12 +2652,11 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
 
             <div className="form-row-2">
               <div className="field">
-                <label htmlFor="guestEmail">Email Address</label>
+                <label htmlFor="guestEmail">Email Address (Optional)</label>
                 <input
                   type="email"
                   id="guestEmail"
-                  placeholder="you@example.com"
-                  required
+                  placeholder="you@example.com (optional)"
                   value=${guestEmail}
                   onChange=${(e) => setGuestEmail(e.target.value)}
                 />
@@ -1595,7 +2689,7 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
                   min=${defaultCheckIn}
                   required
                   value=${checkIn}
-                  onChange=${(e) => setCheckIn(e.target.value)}
+                  onChange=${(e) => handleCheckInChange(e.target.value)}
                 />
               </div>
               <div className="field">
@@ -1603,7 +2697,7 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
                 <input
                   type="date"
                   id="bookingCheckOut"
-                  min=${defaultCheckOut}
+                  min=${checkIn || defaultCheckOut}
                   required
                   value=${checkOut}
                   onChange=${(e) => setCheckOut(e.target.value)}
@@ -1641,36 +2735,136 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
               </div>
             </div>
 
-            <div className="form-row-2">
-              <div className="field">
-                <label htmlFor="paymentMode">Online Payment Mode</label>
-                <select
-                  id="paymentMode"
-                  value=${paymentMode}
-                  onChange=${(e) => setPaymentMode(e.target.value)}
-                >
-                  <option value="UPI / GPay / PhonePe">UPI / GPay / PhonePe</option>
-                  <option value="Debit / Credit Card">Debit / Credit Card</option>
-                  <option value="Pay at Hotel Desk">Pay at Hotel Desk</option>
-                </select>
+            <div className="field">
+              <label>Select Payment Option</label>
+              <div className="payment-method-grid" role="radiogroup" aria-label="Payment method">
+                ${PAYMENT_OPTIONS.map(
+                  (opt) => html`
+                    <button
+                      key=${opt.value}
+                      type="button"
+                      className=${`payment-method-card ${paymentMode === opt.value ? "active" : ""}`}
+                      onClick=${() => setPaymentMode(opt.value)}
+                    >
+                      <span className="payment-method-icon">${opt.icon}</span>
+                      <span>
+                        <strong>${opt.title}</strong>
+                        <small>${opt.sub}</small>
+                      </span>
+                    </button>
+                  `
+                )}
               </div>
-              <div className="field">
-                <label htmlFor="notifyVia">Send Booking Message Via</label>
-                <select
-                  id="notifyVia"
-                  value=${notifyVia}
-                  onChange=${(e) => setNotifyVia(e.target.value)}
-                >
-                  <option value="whatsapp">WhatsApp (6281324877)</option>
-                  <option value="email">Email (thangulasiva84@gmail.com)</option>
-                </select>
-              </div>
+            </div>
+
+            ${(() => {
+              const upiUri = buildUpiUri(pricing.total, `SK Rooms ${room.roomNumber}`);
+              const qrDataUrl = paymentMode === "QR Code Payment" ? createQrDataUrl(upiUri) : null;
+
+              if (paymentMode === "UPI Payment") {
+                return html`
+                  <div className="payment-panel-box">
+                    <div className="payment-upi-row">
+                      <div>
+                        <small style=${{ display: "block", color: "var(--text-muted)" }}>SK Rooms Official UPI ID</small>
+                        <span className="payment-upi-id">${MERCHANT_UPI_ID}</span>
+                      </div>
+                      <a href=${upiUri} className="btn btn-emerald dash-book-btn">
+                        📱 Open UPI App (${formatINR(pricing.total)})
+                      </a>
+                    </div>
+                    <div className="field">
+                      <label htmlFor="paymentRefInput">UPI Transaction / UTR ID (Optional)</label>
+                      <input
+                        type="text"
+                        id="paymentRefInput"
+                        placeholder="e.g. 432819048211 (auto-generated if blank)"
+                        value=${paymentRef}
+                        onChange=${(e) => setPaymentRef(e.target.value)}
+                      />
+                    </div>
+                  </div>
+                `;
+              }
+
+              if (paymentMode === "QR Code Payment") {
+                return html`
+                  <div className="payment-panel-box">
+                    <div className="qr-preview-card">
+                      <div className="qr-frame">
+                        ${qrDataUrl
+                          ? html`<img src=${qrDataUrl} alt=${`UPI QR Code for ${formatINR(pricing.total)}`} />`
+                          : html`<span style=${{ color: "#000", fontSize: "0.75rem", fontWeight: 700, textAlign: "center" }}>UPI ID:<br />${MERCHANT_UPI_ID}</span>`}
+                      </div>
+                      <div className="qr-info">
+                        <strong>Scan & Pay ${formatINR(pricing.total)}</strong>
+                        <p>Scan using Google Pay, PhonePe, Paytm, or BHIM UPI.</p>
+                        <span className="payment-upi-id">${MERCHANT_UPI_ID}</span>
+                        <div className="field">
+                          <label htmlFor="paymentRefQr">Payment Ref / UTR (Optional)</label>
+                          <input
+                            type="text"
+                            id="paymentRefQr"
+                            placeholder="Enter UTR after scanning (optional)"
+                            value=${paymentRef}
+                            onChange=${(e) => setPaymentRef(e.target.value)}
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                `;
+              }
+
+              if (paymentMode === "Cash Payment") {
+                return html`
+                  <div className="payment-panel-box">
+                    <div className="payment-upi-row">
+                      <strong style=${{ color: "#fde68a", fontSize: "0.88rem" }}>
+                        💵 Pay ${formatINR(pricing.total)} in Cash at Hotel Desk
+                      </strong>
+                      <span className="payment-status-pill pending">Pay on Check-In</span>
+                    </div>
+                    <p className="dash-api-note">
+                      Instant reservation & printable cash booking receipt will be generated now; settle cash when arriving at Main Bazaar Road, Paderu.
+                    </p>
+                  </div>
+                `;
+              }
+
+              return html`
+                <div className="payment-panel-box">
+                  <div className="field">
+                    <label htmlFor="paymentRefCard">Card Approval / Reference No. (Optional)</label>
+                    <input
+                      type="text"
+                      id="paymentRefCard"
+                      placeholder="Card swipe / last 4 digits (optional)"
+                      value=${paymentRef}
+                      onChange=${(e) => setPaymentRef(e.target.value)}
+                    />
+                  </div>
+                </div>
+              `;
+            })()}
+
+            <div className="field">
+              <label htmlFor="notifyVia">Send Booking Message Via</label>
+              <select
+                id="notifyVia"
+                value=${notifyVia}
+                onChange=${(e) => setNotifyVia(e.target.value)}
+              >
+                <option value="whatsapp">WhatsApp (6281324877)</option>
+                <option value="email">Email (thangulasiva84@gmail.com)</option>
+                <option value="none">Instant Confirm Only</option>
+              </select>
             </div>
 
             <p className="form-error">${error}</p>
 
-            <button type="submit" className="btn btn-accent" style=${{ width: "100%" }}>
-              Confirm Booking & Send Message
+            <button type="submit" className="btn btn-accent" style=${{ width: "100%" }} disabled=${submitting}>
+              ${submitting ? "Confirming Booking..." : "Confirm Booking & Send Message"}
             </button>
           </form>
         `}
@@ -1680,7 +2874,7 @@ function BookingModal({ room, currentUser, defaultCheckIn, defaultCheckOut, onCl
   `;
 }
 
-function MyBookingsModal({ isOpen, bookings, onClose, onCancelBooking }) {
+function MyBookingsModal({ isOpen, bookings, onClose, onCancelBooking, onSendNotification, onOpenReceipt, onMarkPaid }) {
   if (!isOpen) return null;
 
   return html`
@@ -1729,12 +2923,62 @@ function MyBookingsModal({ isOpen, bookings, onClose, onCancelBooking }) {
                             ${booking.nights === 1 ? "night" : "nights"})
                           </span>
                           <span>
-                            <strong>Guests:</strong> ${booking.guests} • <strong>Total Paid:</strong>{" "}
+                            <strong>Guests:</strong> ${booking.guests} • <strong>Total:</strong>{" "}
                             ${formatINR(booking.total)}
+                          </span>
+                          <span>
+                            <strong>Payment:</strong> ${booking.paymentMode} •{" "}
+                            <span className=${`payment-status-pill ${(booking.paymentStatus || "Paid") === "Paid" ? "paid" : "pending"}`}>
+                              ${booking.paymentStatus || "Paid"}
+                            </span>
+                            ${booking.receiptNo ? ` • ${booking.receiptNo}` : ""}
                           </span>
                           ${booking.requests
                             ? html`<span><strong>Notes:</strong> ${booking.requests}</span>`
                             : null}
+                        </div>
+                        <div className="notif-mini-actions" style=${{ marginBottom: "10px" }}>
+                          <button
+                            type="button"
+                            className="notif-mini-link"
+                            onClick=${() => onOpenReceipt && onOpenReceipt(booking)}
+                          >
+                            🧾 Payment Receipt
+                          </button>
+                          ${(booking.paymentStatus || "Paid") !== "Paid"
+                            ? html`
+                                <button
+                                  type="button"
+                                  className="notif-mini-link"
+                                  onClick=${() => onMarkPaid && onMarkPaid(booking)}
+                                >
+                                  💵 Mark Cash Paid
+                                </button>
+                              `
+                            : null}
+                          <button
+                            type="button"
+                            className="notif-mini-link"
+                            onClick=${() => onSendNotification && onSendNotification(booking, "checkin_reminder")}
+                          >
+                            ⏰ Check-In Reminder
+                          </button>
+                          <button
+                            type="button"
+                            className="notif-mini-link"
+                            onClick=${() => onSendNotification && onSendNotification(booking, "payment_confirmation")}
+                          >
+                            💳 Payment Confirm
+                          </button>
+                          <a
+                            href=${getSmsUrl(
+                              booking.guestPhone,
+                              buildNotificationContent("booking_confirmation", booking).message
+                            )}
+                            className="notif-mini-link"
+                          >
+                            📱 SMS Guest
+                          </a>
                         </div>
                         <div className="notify-actions">
                           <a
@@ -1749,7 +2993,8 @@ function MyBookingsModal({ isOpen, bookings, onClose, onCancelBooking }) {
                           <a
                             href=${getEmailUrl(
                               `Room Booking ${booking.bookingId} - ${booking.roomName}`,
-                              buildBookingMessage(booking)
+                              buildBookingMessage(booking),
+                              booking.guestEmail || OWNER_EMAIL
                             )}
                             className="btn btn-outline"
                             style=${{ padding: "7px 14px", fontSize: "0.84rem" }}
@@ -1769,6 +3014,730 @@ function MyBookingsModal({ isOpen, bookings, onClose, onCancelBooking }) {
                   )}
                 </div>
               `}
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function ReceiptModal({ booking, onClose }) {
+  if (!booking) return null;
+  const receiptNo = booking.receiptNo || `RCPT-${String(booking.bookingId || "").replace(/^SKR-/, "")}`;
+  const isPaid =
+    booking.paymentStatus === "Paid" ||
+    (!String(booking.paymentMode || "").toLowerCase().includes("cash") &&
+      !String(booking.paymentMode || "").toLowerCase().includes("desk") &&
+      booking.paymentStatus !== "Pay Cash at Desk");
+  const subtotal = Math.round(Number(booking.total || 0) / (1 + GST_RATE));
+  const gstAmount = Math.max(0, Number(booking.total || 0) - subtotal);
+  const receiptText = buildReceiptText(booking);
+
+  return html`
+    <div
+      className="modal-backdrop open"
+      aria-hidden="false"
+      onClick=${(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+    >
+      <div className="modal receipt-print-modal" role="dialog" aria-modal="true" aria-labelledby="receiptModalTitle">
+        <div className="modal-header no-print">
+          <h3 id="receiptModalTitle">🧾 Payment Receipt</h3>
+          <button type="button" className="close-btn" aria-label="Close" onClick=${onClose}>✕</button>
+        </div>
+        <div className="modal-body">
+          <div className="receipt-sheet">
+            <div className="receipt-head">
+              <div>
+                <strong className="receipt-brand">SK ROOMS</strong>
+                <div className="receipt-sub">Main Bazaar Road, Paderu, ASR District, AP</div>
+                <div className="receipt-sub">Phone: +91 6281324877 • thangulasiva84@gmail.com</div>
+              </div>
+              <div style=${{ textAlign: "right" }}>
+                <span className=${`payment-status-pill ${isPaid ? "paid" : "pending"}`}>
+                  ${isPaid ? "✓ PAID" : "PAY CASH AT DESK"}
+                </span>
+                <div className="receipt-sub" style=${{ marginTop: "4px" }}>
+                  Receipt: ${receiptNo}
+                </div>
+              </div>
+            </div>
+
+            <div className="receipt-grid">
+              <div>
+                <span>Booking ID</span>
+                <strong>${booking.bookingId}</strong>
+              </div>
+              <div>
+                <span>Guest Name</span>
+                <strong>${booking.guestName}</strong>
+              </div>
+              <div>
+                <span>Mobile / Email</span>
+                <strong>${booking.guestPhone}${booking.guestEmail ? ` • ${booking.guestEmail}` : ""}</strong>
+              </div>
+              <div>
+                <span>Room & Category</span>
+                <strong>${booking.roomName} (${booking.categoryLabel})</strong>
+              </div>
+              <div>
+                <span>Check-In / Check-Out</span>
+                <strong>${booking.checkIn} to ${booking.checkOut} (${booking.nights}N)</strong>
+              </div>
+              <div>
+                <span>Payment Method</span>
+                <strong>${booking.paymentMode}</strong>
+              </div>
+              <div>
+                <span>Transaction / Ref ID</span>
+                <strong>${booking.paymentRef || receiptNo}</strong>
+              </div>
+              <div>
+                <span>Booked Time</span>
+                <strong>${booking.createdAt || "Today"}</strong>
+              </div>
+            </div>
+
+            <div className="receipt-totals">
+              <div className="summary-line">
+                <span>Room Charges (${booking.nights} ${booking.nights === 1 ? "night" : "nights"})</span>
+                <strong>${formatINR(subtotal)}</strong>
+              </div>
+              <div className="summary-line">
+                <span>GST (12%)</span>
+                <span>${formatINR(gstAmount)}</span>
+              </div>
+              <div className="summary-line total">
+                <span>${isPaid ? "Total Paid" : "Total Payable in Cash"}</span>
+                <span>${formatINR(booking.total)}</span>
+              </div>
+            </div>
+          </div>
+
+          <div className="notify-actions no-print" style=${{ marginBottom: "10px" }}>
+            <button type="button" className="btn btn-primary" onClick=${() => window.print()}>
+              🖨️ Print / Save PDF
+            </button>
+            <a
+              href=${getWhatsAppUrl(receiptText)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-whatsapp"
+            >
+              💬 WhatsApp Receipt
+            </a>
+            <a
+              href=${getEmailUrl(
+                `SK Rooms Payment Receipt ${receiptNo} (${booking.bookingId})`,
+                receiptText,
+                booking.guestEmail || OWNER_EMAIL
+              )}
+              className="btn btn-outline"
+            >
+              ✉️ Email Receipt
+            </a>
+          </div>
+
+          <button type="button" className="btn btn-outline no-print" style=${{ width: "100%" }} onClick=${onClose}>
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function AdminDashboardModal({
+  isOpen,
+  bookings,
+  notifications,
+  reviews,
+  users,
+  onClose,
+  onMarkPaid,
+  onCancelBooking,
+  onOpenReceipt,
+  onSendNotification,
+  onCheckReminders,
+  onRefreshBackend
+}) {
+  const [tab, setTab] = useState("overview");
+  const [overview, setOverview] = useState(null);
+  const [loading, setLoading] = useState(false);
+
+  const [smsProvider, setSmsProvider] = useState("none");
+  const [smsEnabled, setSmsEnabled] = useState(false);
+  const [smsApiKey, setSmsApiKey] = useState("");
+  const [smsHasSavedKey, setSmsHasSavedKey] = useState(false);
+  const [smsMaskedKey, setSmsMaskedKey] = useState("");
+  const [smsSenderId, setSmsSenderId] = useState("SKROOM");
+  const [smsAccountSid, setSmsAccountSid] = useState("");
+  const [smsFromNumber, setSmsFromNumber] = useState("");
+  const [smsWebhookUrl, setSmsWebhookUrl] = useState("");
+  const [smsSaving, setSmsSaving] = useState(false);
+  const [smsFeedback, setSmsFeedback] = useState("");
+  const [testPhone, setTestPhone] = useState("+91 6281324877");
+  const [testMessage, setTestMessage] = useState("SK Rooms Paderu test alert: Your SMS gateway is connected!");
+  const [testSending, setTestSending] = useState(false);
+  const [testResult, setTestResult] = useState("");
+
+  const applySmsConfig = React.useCallback((cfg) => {
+    if (!cfg) return;
+    setSmsProvider(cfg.provider || "none");
+    setSmsEnabled(Boolean(cfg.enabled));
+    setSmsHasSavedKey(Boolean(cfg.hasApiKey));
+    setSmsMaskedKey(cfg.maskedApiKey || "");
+    setSmsSenderId(cfg.senderId || "SKROOM");
+    setSmsAccountSid(cfg.accountSid || "");
+    setSmsFromNumber(cfg.fromNumber || "");
+    setSmsWebhookUrl(cfg.webhookUrl || "");
+  }, []);
+
+  const loadOverview = React.useCallback(async () => {
+    setLoading(true);
+    try {
+      const data = await apiRequest("/api/admin/overview");
+      if (data && data.stats) {
+        setOverview(data);
+        if (data.smsConfig) applySmsConfig(data.smsConfig);
+      }
+    } catch {
+      setOverview(null);
+    } finally {
+      setLoading(false);
+    }
+  }, [applySmsConfig]);
+
+  useEffect(() => {
+    if (isOpen) {
+      loadOverview();
+      apiRequest("/api/sms/config")
+        .then((res) => {
+          if (res && res.config) applySmsConfig(res.config);
+        })
+        .catch(() => {});
+    }
+  }, [isOpen, loadOverview, applySmsConfig, bookings.length, notifications.length]);
+
+  const handleSaveSmsConfig = async (e, clearKey = false) => {
+    if (e && e.preventDefault) e.preventDefault();
+    setSmsSaving(true);
+    setSmsFeedback("");
+    try {
+      const res = await apiRequest("/api/sms/config", {
+        method: "POST",
+        body: JSON.stringify({
+          provider: smsProvider,
+          enabled: smsEnabled && smsProvider !== "none",
+          apiKey: smsApiKey.trim(),
+          clearApiKey: clearKey,
+          senderId: smsSenderId.trim() || "SKROOM",
+          accountSid: smsAccountSid.trim(),
+          fromNumber: smsFromNumber.trim(),
+          webhookUrl: smsWebhookUrl.trim()
+        })
+      });
+      if (res && res.config) {
+        applySmsConfig(res.config);
+        setSmsApiKey("");
+        setSmsFeedback(
+          clearKey
+            ? "Saved API key cleared."
+            : res.config.enabled
+              ? `SMS API saved (${res.config.provider.toUpperCase()} enabled).`
+              : "SMS settings saved in Local Log mode."
+        );
+      }
+    } catch (err) {
+      setSmsFeedback(err && err.message ? err.message : "Could not save SMS API settings.");
+    } finally {
+      setSmsSaving(false);
+    }
+  };
+
+  const handleSendTestSms = async (e) => {
+    e.preventDefault();
+    setTestSending(true);
+    setTestResult("");
+    try {
+      const res = await apiRequest("/api/sms/send", {
+        method: "POST",
+        body: JSON.stringify({
+          phone: testPhone.trim(),
+          message: testMessage.trim()
+        })
+      });
+      if (res && res.smsDelivery) {
+        setTestResult(`${res.smsDelivery.status}: ${res.smsDelivery.detail}`);
+        loadOverview();
+        onRefreshBackend && onRefreshBackend();
+      }
+    } catch (err) {
+      setTestResult(err && err.message ? err.message : "Failed to dispatch SMS.");
+    } finally {
+      setTestSending(false);
+    }
+  };
+
+  if (!isOpen) return null;
+
+  const activeBookings = overview?.bookings || bookings;
+  const activeUsers = overview?.users || users;
+  const activeInquiries = overview?.inquiries || [];
+  const activeNotifications = overview?.notifications || notifications;
+  const activeReviews = overview?.reviews || reviews;
+
+  const revenueTotal = overview?.stats?.revenueTotal ?? activeBookings.reduce((s, b) => s + Number(b.total || 0), 0);
+  const paidTotal =
+    overview?.stats?.paidTotal ??
+    activeBookings
+      .filter((b) => (b.paymentStatus || "Paid") === "Paid")
+      .reduce((s, b) => s + Number(b.total || 0), 0);
+  const pendingCashTotal = Math.max(0, revenueTotal - paidTotal);
+  const avgRating =
+    overview?.stats?.avgRating ??
+    (activeReviews.length > 0
+      ? (activeReviews.reduce((s, r) => s + Number(r.rating || 5), 0) / activeReviews.length).toFixed(1)
+      : "5.0");
+
+  return html`
+    <div
+      className="modal-backdrop open"
+      aria-hidden="false"
+      onClick=${(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+    >
+      <div className="modal admin-modal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+        <div className="modal-header">
+          <div>
+            <span className="dash-eyebrow">Management Console</span>
+            <h3 id="adminModalTitle">🛡️ SK Rooms Admin Dashboard</h3>
+          </div>
+          <div style=${{ display: "flex", gap: "8px", alignItems: "center" }}>
+            <button
+              type="button"
+              className="btn btn-outline dash-book-btn"
+              onClick=${() => {
+                loadOverview();
+                onRefreshBackend && onRefreshBackend();
+              }}
+            >
+              ${loading ? "Syncing..." : "↻ Refresh"}
+            </button>
+            <button type="button" className="close-btn" aria-label="Close Admin Dashboard" onClick=${onClose}>
+              ✕
+            </button>
+          </div>
+        </div>
+
+        <div className="modal-body">
+          <div className="admin-tabs">
+            <button
+              type="button"
+              className=${`admin-tab-btn ${tab === "overview" ? "active" : ""}`}
+              onClick=${() => setTab("overview")}
+            >
+              📊 Overview
+            </button>
+            <button
+              type="button"
+              className=${`admin-tab-btn ${tab === "bookings" ? "active" : ""}`}
+              onClick=${() => setTab("bookings")}
+            >
+              🛏️ Bookings & Cash (${activeBookings.length})
+            </button>
+            <button
+              type="button"
+              className=${`admin-tab-btn ${tab === "notifications" ? "active" : ""}`}
+              onClick=${() => setTab("notifications")}
+            >
+              🔔 Email/SMS Logs (${activeNotifications.length})
+            </button>
+            <button
+              type="button"
+              className=${`admin-tab-btn ${tab === "guests" ? "active" : ""}`}
+              onClick=${() => setTab("guests")}
+            >
+              💬 Inquiries & Users (${activeInquiries.length + activeUsers.length})
+            </button>
+            <button
+              type="button"
+              className=${`admin-tab-btn ${tab === "reviews" ? "active" : ""}`}
+              onClick=${() => setTab("reviews")}
+            >
+              ⭐ Reviews (${activeReviews.length})
+            </button>
+            <button
+              type="button"
+              className=${`admin-tab-btn ${tab === "sms_api" ? "active" : ""}`}
+              onClick=${() => setTab("sms_api")}
+            >
+              📩 SMS API ${smsEnabled && smsProvider !== "none" ? "• Live" : ""}
+            </button>
+          </div>
+
+          ${tab === "overview"
+            ? html`
+                <div className="admin-kpi-grid">
+                  <div className="dash-kpi kpi-green">
+                    <span>Total Revenue</span>
+                    <strong>${formatINR(revenueTotal)}</strong>
+                    <small>${activeBookings.length} booking(s)</small>
+                  </div>
+                  <div className="dash-kpi">
+                    <span>Collected Online/Cash</span>
+                    <strong>${formatINR(paidTotal)}</strong>
+                    <small>Confirmed receipts</small>
+                  </div>
+                  <div className="dash-kpi kpi-gold">
+                    <span>Cash Due at Desk</span>
+                    <strong>${formatINR(pendingCashTotal)}</strong>
+                    <small>Settle on check-in</small>
+                  </div>
+                  <div className="dash-kpi">
+                    <span>Avg Guest Rating</span>
+                    <strong>${avgRating} ★</strong>
+                    <small>${activeReviews.length} reviews • ${activeUsers.length} users</small>
+                  </div>
+                </div>
+                <div className="notify-actions">
+                  <button type="button" className="btn btn-primary" onClick=${() => setTab("bookings")}>
+                    Manage Bookings & Cash
+                  </button>
+                  <button type="button" className="btn btn-emerald" onClick=${onCheckReminders}>
+                    ⏰ Send Today's Check-In Reminders
+                  </button>
+                </div>
+              `
+            : null}
+
+          ${tab === "bookings"
+            ? html`
+                <div className="admin-table-list">
+                  ${activeBookings.length === 0
+                    ? html`<p className="dash-api-note">No bookings recorded yet.</p>`
+                    : activeBookings.map(
+                        (bk) => html`
+                          <div key=${bk.bookingId} className="admin-row-card">
+                            <div>
+                              <strong style=${{ color: "#ffffff" }}>
+                                ${bk.bookingId} • ${bk.roomName}
+                              </strong>
+                              <div className="receipt-sub">
+                                ${bk.guestName} (${bk.guestPhone}) • ${bk.checkIn} to ${bk.checkOut}
+                              </div>
+                              <div className="receipt-sub">
+                                ${formatINR(bk.total)} • ${bk.paymentMode} •{" "}
+                                <span className=${`payment-status-pill ${(bk.paymentStatus || "Paid") === "Paid" ? "paid" : "pending"}`}>
+                                  ${bk.paymentStatus || "Paid"}
+                                </span>
+                              </div>
+                            </div>
+                            <div className="notif-mini-actions">
+                              <button type="button" className="notif-mini-link" onClick=${() => onOpenReceipt(bk)}>
+                                🧾 Receipt
+                              </button>
+                              ${(bk.paymentStatus || "Paid") !== "Paid"
+                                ? html`
+                                    <button
+                                      type="button"
+                                      className="notif-mini-link"
+                                      onClick=${async () => {
+                                        await onMarkPaid(bk);
+                                        loadOverview();
+                                      }}
+                                    >
+                                      💵 Mark Paid
+                                    </button>
+                                  `
+                                : null}
+                              <button
+                                type="button"
+                                className="notif-mini-link"
+                                onClick=${() => onSendNotification(bk, "checkin_reminder")}
+                              >
+                                ⏰ Reminder
+                              </button>
+                              <button
+                                type="button"
+                                className="btn btn-danger-outline"
+                                style=${{ padding: "4px 10px", fontSize: "0.74rem" }}
+                                onClick=${async () => {
+                                  await onCancelBooking(bk.bookingId);
+                                  loadOverview();
+                                }}
+                              >
+                                Cancel
+                              </button>
+                            </div>
+                          </div>
+                        `
+                      )}
+                </div>
+              `
+            : null}
+
+          ${tab === "notifications"
+            ? html`
+                <div className="admin-table-list">
+                  ${activeNotifications.length === 0
+                    ? html`<p className="dash-api-note">No Email or SMS notifications logged yet.</p>`
+                    : activeNotifications.map(
+                        (notif) => html`
+                          <div key=${notif.id} className="notif-card">
+                            <div className="notif-card-head">
+                              <span className=${`notif-type-badge type-${notif.type}`}>
+                                ${NOTIFICATION_LABELS[notif.type] || notif.type}
+                              </span>
+                              <span className="dash-status open">${notif.bookingId}</span>
+                            </div>
+                            <span className="notif-card-title">${notif.subject}</span>
+                            <p className="notif-card-msg">${notif.message}</p>
+                            <div className="notif-mini-actions">
+                              <a href=${getSmsUrl(notif.recipientPhone, notif.message)} className="notif-mini-link">
+                                📱 SMS ${notif.recipientPhone}
+                              </a>
+                              <a
+                                href=${getEmailUrl(notif.subject, notif.message, notif.recipientEmail || OWNER_EMAIL)}
+                                className="notif-mini-link"
+                              >
+                                ✉️ Email
+                              </a>
+                            </div>
+                          </div>
+                        `
+                      )}
+                </div>
+              `
+            : null}
+
+          ${tab === "guests"
+            ? html`
+                <div className="admin-table-list">
+                  <div className="dash-board-head"><span>Customer Inquiries (${activeInquiries.length})</span></div>
+                  ${activeInquiries.length === 0
+                    ? html`<p className="dash-api-note">No inquiries yet.</p>`
+                    : activeInquiries.map(
+                        (inq) => html`
+                          <div key=${inq.id} className="admin-row-card">
+                            <div>
+                              <strong style=${{ color: "#ffffff" }}>${inq.name} (${inq.phone})</strong>
+                              <p className="notif-card-msg">${inq.message}</p>
+                            </div>
+                          </div>
+                        `
+                      )}
+                  <div className="dash-board-head" style=${{ marginTop: "8px" }}>
+                    <span>Registered Users (${activeUsers.length})</span>
+                  </div>
+                  ${activeUsers.length === 0
+                    ? html`<p className="dash-api-note">No registered users yet.</p>`
+                    : activeUsers.map(
+                        (u) => html`
+                          <div key=${u.id} className="admin-row-card">
+                            <div>
+                              <strong style=${{ color: "#ffffff" }}>${u.name}</strong>
+                              <div className="receipt-sub">${u.phone} • ${u.email}</div>
+                            </div>
+                          </div>
+                        `
+                      )}
+                </div>
+              `
+            : null}
+
+          ${tab === "reviews"
+            ? html`
+                <div className="admin-table-list">
+                  ${activeReviews.map(
+                    (rev) => html`
+                      <div key=${rev.id} className="admin-row-card">
+                        <div>
+                          <strong style=${{ color: "#ffffff" }}>
+                            ${rev.guestName} • ${"★".repeat(Number(rev.rating || 5))}
+                          </strong>
+                          <div className="review-room-tag">${rev.roomName}</div>
+                          <p className="notif-card-msg">${rev.comment}</p>
+                        </div>
+                      </div>
+                    `
+                  )}
+                </div>
+              `
+            : null}
+
+          ${tab === "sms_api"
+            ? html`
+                <div className="admin-list" style=${{ display: "grid", gap: "16px" }}>
+                  <form className="admin-booking-card" onSubmit=${(e) => handleSaveSmsConfig(e, false)}>
+                    <div className="admin-booking-top" style=${{ marginBottom: "10px" }}>
+                      <div>
+                        <strong>📩 Live SMS API Gateway</strong>
+                        <small style=${{ display: "block", color: "#94a3b8" }}>
+                          Automatically dispatches SMS on Booking Confirmation, Payment, Reminders & Cancellations.
+                        </small>
+                      </div>
+                      <span className=${`notif-badge ${smsEnabled && smsProvider !== "none" ? "badge-emerald" : "badge-amber"}`}>
+                        ${smsEnabled && smsProvider !== "none" ? `${smsProvider.toUpperCase()} LIVE` : "LOCAL LOG MODE"}
+                      </span>
+                    </div>
+
+                    <div className="booking-grid" style=${{ marginBottom: "10px" }}>
+                      <div className="field-group">
+                        <label>SMS Provider</label>
+                        <select
+                          value=${smsProvider}
+                          onChange=${(e) => {
+                            const next = e.target.value;
+                            setSmsProvider(next);
+                            setSmsEnabled(next !== "none");
+                          }}
+                        >
+                          <option value="none">Local SQLite Log + Device SMS</option>
+                          <option value="fast2sms">Fast2SMS (India)</option>
+                          <option value="twilio">Twilio SMS API</option>
+                          <option value="webhook">Custom SMS Webhook (POST JSON)</option>
+                        </select>
+                      </div>
+                      <div className="field-group">
+                        <label>Sender ID / Tag</label>
+                        <input
+                          type="text"
+                          value=${smsSenderId}
+                          onChange=${(e) => setSmsSenderId(e.target.value)}
+                          placeholder="SKROOM"
+                        />
+                      </div>
+                    </div>
+
+                    ${smsProvider === "twilio"
+                      ? html`
+                          <div className="booking-grid" style=${{ marginBottom: "10px" }}>
+                            <div className="field-group">
+                              <label>Twilio Account SID</label>
+                              <input
+                                type="text"
+                                value=${smsAccountSid}
+                                onChange=${(e) => setSmsAccountSid(e.target.value)}
+                                placeholder="ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+                              />
+                            </div>
+                            <div className="field-group">
+                              <label>Twilio From Number</label>
+                              <input
+                                type="text"
+                                value=${smsFromNumber}
+                                onChange=${(e) => setSmsFromNumber(e.target.value)}
+                                placeholder="+15551234567"
+                              />
+                            </div>
+                          </div>
+                        `
+                      : null}
+
+                    ${smsProvider === "webhook"
+                      ? html`
+                          <div className="field-group" style=${{ marginBottom: "10px" }}>
+                            <label>Webhook Endpoint URL</label>
+                            <input
+                              type="url"
+                              value=${smsWebhookUrl}
+                              onChange=${(e) => setSmsWebhookUrl(e.target.value)}
+                              placeholder="https://your-sms-gateway.example.com/send"
+                            />
+                          </div>
+                        `
+                      : null}
+
+                    ${smsProvider !== "none"
+                      ? html`
+                          <div className="field-group" style=${{ marginBottom: "10px" }}>
+                            <label>
+                              ${smsProvider === "twilio"
+                                ? "Twilio Auth Token"
+                                : smsProvider === "fast2sms"
+                                  ? "Fast2SMS API Key"
+                                  : "Bearer Token (Optional)"}
+                              ${smsHasSavedKey ? ` (Saved: ${smsMaskedKey})` : ""}
+                            </label>
+                            <input
+                              type="password"
+                              value=${smsApiKey}
+                              onChange=${(e) => setSmsApiKey(e.target.value)}
+                              placeholder=${smsHasSavedKey ? "Leave blank to keep saved key" : "Paste your SMS API secret key"}
+                            />
+                          </div>
+                        `
+                      : null}
+
+                    <label style=${{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "12px", fontSize: "0.9rem", cursor: "pointer" }}>
+                      <input
+                        type="checkbox"
+                        checked=${smsEnabled && smsProvider !== "none"}
+                        disabled=${smsProvider === "none"}
+                        onChange=${(e) => setSmsEnabled(e.target.checked)}
+                      />
+                      Enable automatic live SMS delivery on booking & payment events
+                    </label>
+
+                    ${smsFeedback ? html`<p className="api-feedback" style=${{ marginBottom: "10px" }}>${smsFeedback}</p>` : null}
+
+                    <div className="notify-actions">
+                      <button type="submit" className="btn btn-primary" disabled=${smsSaving}>
+                        ${smsSaving ? "Saving..." : "💾 Save SMS API Config"}
+                      </button>
+                      ${smsHasSavedKey
+                        ? html`
+                            <button
+                              type="button"
+                              className="btn btn-outline"
+                              disabled=${smsSaving}
+                              onClick=${(e) => handleSaveSmsConfig(e, true)}
+                            >
+                              Clear Saved Key
+                            </button>
+                          `
+                        : null}
+                    </div>
+                  </form>
+
+                  <form className="admin-booking-card" onSubmit=${handleSendTestSms}>
+                    <div className="admin-booking-top" style=${{ marginBottom: "10px" }}>
+                      <div>
+                        <strong>🚀 Send Instant / Test SMS</strong>
+                        <small style=${{ display: "block", color: "#94a3b8" }}>
+                          Uses POST /api/sms/send and records delivery status in Notification Logs.
+                        </small>
+                      </div>
+                    </div>
+                    <div className="field-group" style=${{ marginBottom: "10px" }}>
+                      <label>Recipient Mobile Number</label>
+                      <input
+                        type="tel"
+                        required
+                        value=${testPhone}
+                        onChange=${(e) => setTestPhone(e.target.value)}
+                        placeholder="+91 6281324877"
+                      />
+                    </div>
+                    <div className="field-group" style=${{ marginBottom: "10px" }}>
+                      <label>SMS Message</label>
+                      <textarea
+                        rows="2"
+                        required
+                        value=${testMessage}
+                        onChange=${(e) => setTestMessage(e.target.value)}
+                      ></textarea>
+                    </div>
+                    ${testResult ? html`<p className="api-feedback" style=${{ marginBottom: "10px" }}>${testResult}</p>` : null}
+                    <button type="submit" className="btn btn-emerald" disabled=${testSending}>
+                      ${testSending ? "Sending SMS..." : "📤 Send SMS Now"}
+                    </button>
+                  </form>
+                </div>
+              `
+            : null}
         </div>
       </div>
     </div>
@@ -1830,7 +3799,7 @@ function AuthModal({ isOpen, users, onClose, onRegisterUser, onLoginUser }) {
           return;
         }
       } catch (err) {
-        if (!err.message.includes("Failed to fetch")) {
+        if (err.status && err.status >= 400 && err.status < 500) {
           setError(err.message);
           return;
         }
@@ -2584,23 +4553,89 @@ function App() {
   const [bookings, setBookings] = useState(loadBookings);
   const [users, setUsers] = useState(loadUsers);
   const [currentUser, setCurrentUser] = useState(loadCurrentUser);
+  const [notifications, setNotifications] = useState(loadNotifications);
+  const [reviews, setReviews] = useState(loadReviews);
+  const [availCheckIn, setAvailCheckIn] = useState(defaultCheckIn);
+  const [availCheckOut, setAvailCheckOut] = useState(defaultCheckOut);
+  const [unavailableRoomIds, setUnavailableRoomIds] = useState(null);
+  const [availabilityLabel, setAvailabilityLabel] = useState("");
+  const [checkingAvailability, setCheckingAvailability] = useState(false);
   const [detailsRoomId, setDetailsRoomId] = useState(null);
   const [bookingRoomId, setBookingRoomId] = useState(null);
+  const [receiptBooking, setReceiptBooking] = useState(null);
   const [bookingsModalOpen, setBookingsModalOpen] = useState(false);
   const [dashboardOpen, setDashboardOpen] = useState(false);
+  const [adminModalOpen, setAdminModalOpen] = useState(false);
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [chatOpen, setChatOpen] = useState(false);
+  const [backendOnline, setBackendOnline] = useState(false);
+  const [apiBase, setApiBase] = useState(getApiBase);
+  const [lanUrls, setLanUrls] = useState([]);
   const [toastMessage, setToastMessage] = useState("");
 
-  useEffect(() => {
-    apiRequest("/api/bookings")
-      .then((data) => {
-        if (data && Array.isArray(data.bookings)) {
-          setBookings(data.bookings);
-        }
-      })
-      .catch(() => {});
+  const selectRoomPage = React.useCallback((nextCategory) => {
+    const clean = nextCategory === "ac" || nextCategory === "non-ac" ? nextCategory : "all";
+    setFilter(clean);
+    if (clean === "ac") {
+      window.history.replaceState(null, "", "#/ac-rooms");
+    } else if (clean === "non-ac") {
+      window.history.replaceState(null, "", "#/non-ac-rooms");
+    } else {
+      window.history.replaceState(null, "", "#home");
+    }
   }, []);
+
+  useEffect(() => {
+    if (window.location.hash === "#/ac-rooms") setFilter("ac");
+    if (window.location.hash === "#/non-ac-rooms") setFilter("non-ac");
+  }, []);
+
+  const syncWithBackend = React.useCallback(async (showFeedback = false) => {
+    try {
+      const [healthData, bookingsData, reminderData, notifData, reviewsData] = await Promise.all([
+        apiRequest("/api/health").catch(() => null),
+        apiRequest("/api/bookings"),
+        apiRequest("/api/notifications/check-reminders", { method: "POST" }).catch(() => null),
+        apiRequest("/api/notifications").catch(() => null),
+        apiRequest("/api/reviews").catch(() => null)
+      ]);
+      setBackendOnline(true);
+      if (healthData && Array.isArray(healthData.lanUrls)) {
+        setLanUrls(healthData.lanUrls);
+      }
+      if (bookingsData && Array.isArray(bookingsData.bookings)) {
+        setBookings(bookingsData.bookings);
+      }
+      if (notifData && Array.isArray(notifData.notifications)) {
+        setNotifications(notifData.notifications);
+      }
+      if (reviewsData && Array.isArray(reviewsData.reviews) && reviewsData.reviews.length > 0) {
+        setReviews(reviewsData.reviews);
+      }
+      if (reminderData && reminderData.sentCount > 0) {
+        setToastMessage(`Sent ${reminderData.sentCount} check-in reminder notification(s).`);
+      } else if (showFeedback) {
+        setToastMessage(`Connected to API: ${getApiBase() || window.location.origin}`);
+      }
+      return true;
+    } catch {
+      setBackendOnline(false);
+      if (showFeedback) {
+        setToastMessage("Could not reach API URL. Check server or Wi-Fi IP.");
+      }
+      return false;
+    }
+  }, []);
+
+  useEffect(() => {
+    syncWithBackend(false);
+  }, [syncWithBackend]);
+
+  const handleSaveApiBase = async (nextUrl) => {
+    const resolved = saveCustomApiBase(nextUrl);
+    setApiBase(resolved);
+    await syncWithBackend(true);
+  };
 
   useEffect(() => {
     try {
@@ -2641,8 +4676,10 @@ function App() {
       if (e.key === "Escape") {
         setDetailsRoomId(null);
         setBookingRoomId(null);
+        setReceiptBooking(null);
         setBookingsModalOpen(false);
         setDashboardOpen(false);
+        setAdminModalOpen(false);
         setAuthModalOpen(false);
         setChatOpen(false);
       }
@@ -2663,7 +4700,8 @@ function App() {
         room.categoryLabel.toLowerCase().includes(query) ||
         room.bedType.toLowerCase().includes(query) ||
         room.roomNumber.includes(query) ||
-        room.amenities.some((item) => item.toLowerCase().includes(query));
+        room.amenities.some((item) => item.toLowerCase().includes(query)) ||
+        (room.specialFeatures || []).some((feat) => feat.toLowerCase().includes(query));
       return matchesCategory && matchesGuests && matchesPrice && matchesSearch;
     });
 
@@ -2687,19 +4725,261 @@ function App() {
     [bookingRoomId]
   );
 
-  const handleConfirmBooking = (newBooking) => {
+  useEffect(() => {
+    try {
+      localStorage.setItem(NOTIFICATIONS_STORAGE_KEY, JSON.stringify(notifications));
+    } catch {
+      // Ignore storage errors
+    }
+  }, [notifications]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(REVIEWS_STORAGE_KEY, JSON.stringify(reviews));
+    } catch {
+      // Ignore storage errors
+    }
+  }, [reviews]);
+
+  const appendNotificationLocally = (type, booking) => {
+    const { subject, message } = buildNotificationContent(type, booking);
+    const localNotif = {
+      id: `NTF-${Date.now()}-${Math.floor(100 + Math.random() * 900)}`,
+      bookingId: booking.bookingId,
+      type,
+      channel: booking.guestEmail ? "email_sms" : "sms",
+      recipientName: booking.guestName || "Guest",
+      recipientPhone: booking.guestPhone || "",
+      recipientEmail: booking.guestEmail || "",
+      subject,
+      message,
+      status: "Sent",
+      createdAt: new Date().toISOString()
+    };
+    setNotifications((prev) => [localNotif, ...prev].slice(0, 60));
+    return localNotif;
+  };
+
+  const handleConfirmBooking = (newBooking, serverNotifications) => {
     setBookings((prev) => [newBooking, ...prev]);
-    setToastMessage(`Booking confirmed! ID: ${newBooking.bookingId}`);
+    if (Array.isArray(serverNotifications) && serverNotifications.length > 0) {
+      setNotifications((prev) => [...serverNotifications, ...prev].slice(0, 60));
+    } else {
+      appendNotificationLocally("booking_confirmation", newBooking);
+      if (!String(newBooking.paymentMode || "").toLowerCase().includes("desk")) {
+        appendNotificationLocally("payment_confirmation", newBooking);
+      }
+    }
+    setToastMessage(`Booking confirmed! Email & SMS queued for ${newBooking.bookingId}.`);
   };
 
   const handleCancelBooking = async (targetId) => {
+    const targetBooking = bookings.find((item) => item.bookingId === targetId);
+    let cancelNotif = null;
     try {
-      await apiRequest(`/api/bookings/${encodeURIComponent(targetId)}`, { method: "DELETE" });
+      const apiRes = await apiRequest(`/api/bookings/${encodeURIComponent(targetId)}`, { method: "DELETE" });
+      if (apiRes && apiRes.notification) {
+        cancelNotif = apiRes.notification;
+      }
     } catch {
       // Fallback to local state when running offline/file://
     }
+
+    if (cancelNotif) {
+      setNotifications((prev) => [cancelNotif, ...prev].slice(0, 60));
+    } else if (targetBooking) {
+      cancelNotif = appendNotificationLocally("booking_cancellation", targetBooking);
+    }
+
+    if (targetBooking) {
+      const { subject, message } = buildNotificationContent("booking_cancellation", targetBooking);
+      sendBackgroundEmail({
+        _subject: subject,
+        bookingId: targetBooking.bookingId,
+        status: "Cancelled",
+        guestName: targetBooking.guestName,
+        phone: targetBooking.guestPhone,
+        email: targetBooking.guestEmail || "Not provided",
+        message
+      });
+    }
+
     setBookings((prev) => prev.filter((item) => item.bookingId !== targetId));
-    setToastMessage(`Booking ${targetId} cancelled.`);
+    setToastMessage(`Booking ${targetId} cancelled. Cancellation Email & SMS sent.`);
+  };
+
+  const handleSendNotification = async (booking, type) => {
+    if (!booking) return;
+    let savedNotif = null;
+    try {
+      const res = await apiRequest("/api/notifications/send", {
+        method: "POST",
+        body: JSON.stringify({ bookingId: booking.bookingId, type, channel: "email_sms" })
+      });
+      if (res && res.notification) {
+        savedNotif = res.notification;
+      }
+    } catch {
+      // Fallback to local recording when offline
+    }
+
+    if (savedNotif) {
+      setNotifications((prev) => [savedNotif, ...prev].slice(0, 60));
+    } else {
+      savedNotif = appendNotificationLocally(type, booking);
+    }
+
+    sendBackgroundEmail({
+      _subject: savedNotif.subject,
+      bookingId: booking.bookingId,
+      notificationType: NOTIFICATION_LABELS[type] || type,
+      guestName: booking.guestName,
+      phone: booking.guestPhone,
+      email: booking.guestEmail || "Not provided",
+      message: savedNotif.message
+    });
+
+    setToastMessage(`${NOTIFICATION_LABELS[type] || "Notification"} Email & SMS logged for ${booking.bookingId}.`);
+  };
+
+  const handleCheckReminders = async () => {
+    let sentList = [];
+    try {
+      const res = await apiRequest("/api/notifications/check-reminders", { method: "POST" });
+      if (res && Array.isArray(res.notifications)) {
+        sentList = res.notifications;
+      }
+      const listRes = await apiRequest("/api/notifications").catch(() => null);
+      if (listRes && Array.isArray(listRes.notifications)) {
+        setNotifications(listRes.notifications);
+      }
+    } catch {
+      const tomorrow = new Date(today);
+      tomorrow.setDate(today.getDate() + 1);
+      const validDates = new Set([defaultCheckIn, formatDateInput(tomorrow)]);
+      const due = bookings.filter((b) => validDates.has(b.checkIn));
+      for (const b of due) {
+        const exists = notifications.some(
+          (n) => n.bookingId === b.bookingId && n.type === "checkin_reminder"
+        );
+        if (!exists) {
+          sentList.push(appendNotificationLocally("checkin_reminder", b));
+        }
+      }
+    }
+    setToastMessage(
+      sentList.length > 0
+        ? `Sent ${sentList.length} check-in reminder(s).`
+        : "All today/tomorrow check-in reminders are already up to date."
+    );
+  };
+
+  const handleMarkBookingPaid = async (targetBooking) => {
+    if (!targetBooking) return;
+    let updated = null;
+    let payNotif = null;
+    try {
+      const res = await apiRequest(`/api/bookings/${encodeURIComponent(targetBooking.bookingId)}/pay`, {
+        method: "POST",
+        body: JSON.stringify({ paymentMode: targetBooking.paymentMode || "Cash Payment" })
+      });
+      if (res && res.booking) {
+        updated = res.booking;
+      }
+      if (res && res.notification) {
+        payNotif = res.notification;
+      }
+    } catch {
+      // Offline fallback
+    }
+
+    if (!updated) {
+      updated = {
+        ...targetBooking,
+        paymentStatus: "Paid",
+        paymentRef: `PAID-${Date.now().toString().slice(-6)}`,
+        receiptNo:
+          targetBooking.receiptNo || `RCPT-${String(targetBooking.bookingId).replace(/^SKR-/, "")}`
+      };
+    }
+
+    setBookings((prev) =>
+      prev.map((b) => (b.bookingId === updated.bookingId ? updated : b))
+    );
+    if (payNotif) {
+      setNotifications((prev) => [payNotif, ...prev].slice(0, 60));
+    } else {
+      appendNotificationLocally("payment_confirmation", updated);
+    }
+    setToastMessage(`Payment confirmed & receipt ready for ${updated.bookingId}!`);
+  };
+
+  const handleCheckAvailability = async () => {
+    if (!availCheckIn || !availCheckOut || calculateNights(availCheckIn, availCheckOut) <= 0) {
+      setToastMessage("Please select a check-out date after check-in date.");
+      return;
+    }
+    setCheckingAvailability(true);
+    let busyIds = null;
+    try {
+      const res = await apiRequest(
+        `/api/availability?checkIn=${encodeURIComponent(availCheckIn)}&checkOut=${encodeURIComponent(availCheckOut)}&guests=${minGuests}`
+      );
+      if (res && Array.isArray(res.unavailableRoomIds)) {
+        busyIds = new Set(res.unavailableRoomIds);
+      }
+    } catch {
+      busyIds = new Set(
+        bookings
+          .filter((b) => b.checkIn < availCheckOut && b.checkOut > availCheckIn)
+          .map((b) => b.roomId)
+      );
+    }
+    setCheckingAvailability(false);
+    setUnavailableRoomIds(busyIds);
+    const freeCount = ROOMS.filter((r) => r.maxGuests >= minGuests && !busyIds.has(r.id)).length;
+    setAvailabilityLabel(
+      `${freeCount} room(s) available for ${availCheckIn} to ${availCheckOut} (${minGuests}+ guests)`
+    );
+  };
+
+  const handleResetAvailability = () => {
+    setUnavailableRoomIds(null);
+    setAvailabilityLabel("");
+    setAvailCheckIn(defaultCheckIn);
+    setAvailCheckOut(defaultCheckOut);
+    setMinGuests(1);
+  };
+
+  const handleAddReview = async (payload) => {
+    let savedReview = null;
+    try {
+      const res = await apiRequest("/api/reviews", {
+        method: "POST",
+        body: JSON.stringify(payload)
+      });
+      if (res && res.review) {
+        savedReview = res.review;
+      }
+    } catch {
+      // Offline fallback
+    }
+    if (!savedReview) {
+      const room = ROOMS.find((r) => r.id === payload.roomId);
+      savedReview = {
+        id: `REV-${Date.now()}`,
+        guestName: payload.guestName,
+        roomId: room ? room.id : "",
+        roomName: room ? `${room.name} (Room ${room.roomNumber})` : "SK Rooms Stay",
+        category: room ? room.category : "all",
+        rating: payload.rating,
+        comment: payload.comment,
+        createdAt: new Date().toISOString()
+      };
+    }
+    setReviews((prev) => [savedReview, ...prev]);
+    setToastMessage(`Thank you ${savedReview.guestName}! Review published.`);
+    return true;
   };
 
   const handleRegisterUser = (newUser) => {
@@ -2722,23 +5002,47 @@ function App() {
 
   return html`
     <${React.Fragment}>
+      <div className="site-bg-video-wrap" aria-hidden="true">
+        <video
+          className="site-bg-video"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          poster="images/asr-hills-bg.jpg"
+        >
+          <source src="videos/asr-hills-bg.mp4" type="video/mp4" />
+        </video>
+        <div className="site-bg-overlay"></div>
+      </div>
+
       <${Header}
         bookingCount=${bookings.length}
         currentUser=${currentUser}
+        onSelectRoomPage=${selectRoomPage}
         onOpenBookings=${() => setBookingsModalOpen(true)}
         onOpenDashboard=${() => setDashboardOpen(true)}
+        onOpenAdmin=${() => setAdminModalOpen(true)}
         onOpenAuth=${() => setAuthModalOpen(true)}
         onLogout=${handleLogout}
       />
 
       <${Hero}
-        onQuickFilter=${setFilter}
+        onQuickFilter=${selectRoomPage}
+        onQuickSearch=${({ category, guests, budget }) => {
+          selectRoomPage(category || "all");
+          setMinGuests(guests || 1);
+          setMaxPrice(budget || 0);
+          const roomsEl = document.getElementById("rooms");
+          if (roomsEl) roomsEl.scrollIntoView({ behavior: "smooth" });
+        }}
         onOpenDetails=${setDetailsRoomId}
       />
 
       <${RoomsSection}
         filter=${filter}
-        onFilterChange=${setFilter}
+        onFilterChange=${selectRoomPage}
         search=${search}
         onSearchChange=${setSearch}
         minGuests=${minGuests}
@@ -2749,24 +5053,40 @@ function App() {
         onSortChange=${setSort}
         rooms=${filteredRooms}
         bookings=${bookings}
+        availCheckIn=${availCheckIn}
+        availCheckOut=${availCheckOut}
+        onAvailCheckInChange=${setAvailCheckIn}
+        onAvailCheckOutChange=${setAvailCheckOut}
+        onCheckAvailability=${handleCheckAvailability}
+        onResetAvailability=${handleResetAvailability}
+        unavailableRoomIds=${unavailableRoomIds}
+        availabilityLabel=${availabilityLabel}
+        checkingAvailability=${checkingAvailability}
         onOpenDetails=${setDetailsRoomId}
         onOpenBooking=${setBookingRoomId}
         onResetFilters=${() => {
-          setFilter("all");
+          selectRoomPage("all");
           setSearch("");
           setMinGuests(1);
           setMaxPrice(0);
           setSort("default");
+          handleResetAvailability();
         }}
       />
 
       <${GallerySection} onOpenDetails=${setDetailsRoomId} />
 
-      <${CompareSection} onQuickFilter=${setFilter} />
+      <${CompareSection} onQuickFilter=${selectRoomPage} />
 
       <${FacilitiesSection} />
 
       <${LocationSection} />
+
+      <${ReviewsSection}
+        reviews=${reviews}
+        currentUser=${currentUser}
+        onSubmitReview=${handleAddReview}
+      />
 
       <${ContactSection} onNotify=${setToastMessage} />
 
@@ -2795,6 +5115,11 @@ function App() {
         defaultCheckOut=${defaultCheckOut}
         onClose=${() => setBookingRoomId(null)}
         onConfirm=${handleConfirmBooking}
+        onSendNotification=${handleSendNotification}
+        onOpenReceipt=${(bk) => {
+          setBookingRoomId(null);
+          setReceiptBooking(bk);
+        }}
       />
 
       <${MyBookingsModal}
@@ -2802,6 +5127,17 @@ function App() {
         bookings=${bookings}
         onClose=${() => setBookingsModalOpen(false)}
         onCancelBooking=${handleCancelBooking}
+        onSendNotification=${handleSendNotification}
+        onMarkPaid=${handleMarkBookingPaid}
+        onOpenReceipt=${(bk) => {
+          setBookingsModalOpen(false);
+          setReceiptBooking(bk);
+        }}
+      />
+
+      <${ReceiptModal}
+        booking=${receiptBooking}
+        onClose=${() => setReceiptBooking(null)}
       />
 
       <${AuthModal}
@@ -2816,9 +5152,34 @@ function App() {
         isOpen=${dashboardOpen}
         rooms=${ROOMS}
         bookings=${bookings}
+        notifications=${notifications}
+        backendOnline=${backendOnline}
+        apiBase=${apiBase}
+        lanUrls=${lanUrls}
+        onSaveApiBase=${handleSaveApiBase}
+        onCheckReminders=${handleCheckReminders}
+        onOpenAdmin=${() => setAdminModalOpen(true)}
         onClose=${() => setDashboardOpen(false)}
         onOpenBooking=${setBookingRoomId}
         onOpenBookings=${() => setBookingsModalOpen(true)}
+      />
+
+      <${AdminDashboardModal}
+        isOpen=${adminModalOpen}
+        bookings=${bookings}
+        notifications=${notifications}
+        reviews=${reviews}
+        users=${users}
+        onClose=${() => setAdminModalOpen(false)}
+        onMarkPaid=${handleMarkBookingPaid}
+        onCancelBooking=${handleCancelBooking}
+        onOpenReceipt=${(bk) => {
+          setAdminModalOpen(false);
+          setReceiptBooking(bk);
+        }}
+        onSendNotification=${handleSendNotification}
+        onCheckReminders=${handleCheckReminders}
+        onRefreshBackend=${() => syncWithBackend(true)}
       />
 
       <${ChatWidget}
